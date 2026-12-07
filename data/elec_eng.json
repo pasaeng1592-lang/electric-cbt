@@ -140,7 +140,7 @@
       },
       {
         "n": 12,
-        "q": "그림과 같이 반지름 a[m]의 한번 감긴 원형코일이 균일한 자속밀도 B[Wb/m<sup>2</sup>]인 자계에 놓여 있다. 지금 코일 면을 자계와 나란하게 전류 I[A]를 흘리면 원형코일이 자계로부터 받는 회전 모멘트는 몇 Nm/rad 인가?<br/><img src=\"images/e_0393_442d217ec062.gif\" />",
+        "q": "그림과 같이 반지름 a[m]의 한번 감긴 원형코일이 균일한 자속밀도 B[Wb/m<sup>2</sup>]인 자계에 놓여 있다. 지금 코일 면을 자계와 나란하게 전류 I[A]를 흘리면 원형코일이 자계로부터 받는 회전 모멘트는 몇 Nm/rad 인가?<br/><img src=\"images/e_0180_442d217ec062.gif\" />",
         "o": [
           "πaBI",
           "2πaBI",
@@ -200,7 +200,7 @@
       },
       {
         "n": 17,
-        "q": "그림과 같이 단면적 S=10cm<sup>2</sup>, 자로의 길이 l=20π㎝, 비투자율 ㎲=1000인 철심에 N<sub>1</sub>=N<sub>2</sub>=100인 두 코일을 감았다. 두 코일사이의 상호인덕턴스는 몇 mH 인가?<br/><img src=\"images/e_0394_0b3506c0167f.gif\" />",
+        "q": "그림과 같이 단면적 S=10cm<sup>2</sup>, 자로의 길이 l=20π㎝, 비투자율 ㎲=1000인 철심에 N<sub>1</sub>=N<sub>2</sub>=100인 두 코일을 감았다. 두 코일사이의 상호인덕턴스는 몇 mH 인가?<br/><img src=\"images/e_0181_0b3506c0167f.gif\" />",
         "o": [
           "0.1",
           "1",
@@ -356,7 +356,7 @@
       },
       {
         "n": 30,
-        "q": "그림과 같이 전력선과 통신선 사이에 차폐선을 설치하였다. 이 경우에 통신선의 차폐계수(K)를 구하는 관계식은? 단, 차폐선을 통신선에 근접하여 설치한다.<br/><img src=\"images/e_0395_66bb1c3f7f2d.gif\" />",
+        "q": "그림과 같이 전력선과 통신선 사이에 차폐선을 설치하였다. 이 경우에 통신선의 차폐계수(K)를 구하는 관계식은? 단, 차폐선을 통신선에 근접하여 설치한다.<br/><img src=\"images/e_0182_66bb1c3f7f2d.gif\" />",
         "o": [
           "<tex>K = 1 + \\dfrac{Z_{31}}{Z_{12}}</tex>",
           "<tex>K = 1 - \\dfrac{Z_{31}}{Z_{33}}</tex>",
@@ -404,7 +404,7 @@
       },
       {
         "n": 34,
-        "q": "그림과 같이 “수류가 고체에 둘러싸여 있고 A로부터 유입되는 수량과 B로부터 유출되는 수량이 같다”고 하는 이론은?<br/><img src=\"images/e_0396_12774834f58a.gif\" />",
+        "q": "그림과 같이 “수류가 고체에 둘러싸여 있고 A로부터 유입되는 수량과 B로부터 유출되는 수량이 같다”고 하는 이론은?<br/><img src=\"images/e_0183_12774834f58a.gif\" />",
         "o": [
           "수두이론",
           "연속의 원리",
@@ -476,7 +476,7 @@
       },
       {
         "n": 40,
-        "q": "송전선로의 정전용량은 등가 선간거리 D가 증가하면 어떻게 되는가?<br/><img src=\"images/e_0397_24262563f63c.gif\" />",
+        "q": "송전선로의 정전용량은 등가 선간거리 D가 증가하면 어떻게 되는가?<br/><img src=\"images/e_0184_24262563f63c.gif\" />",
         "o": [
           "증가한다.",
           "감소한다.",
@@ -778,10 +778,10 @@
         "n": 65,
         "q": "다음 방정식으로 표시되는 제어계가 있다. 이 계를 상태 방정식 <tex>\\dot{x}(t)=Ax(t)+Bu(t)</tex>로 나타내면 계수 행렬 A는?<br/><tex>\\dfrac{d^3}{dt^3}c(t)+5\\dfrac{d^2}{dt^2}c(t)+\\dfrac{d}{dt}c(t)+2c(t)=r(t)</tex>",
         "o": [
-          "<img src=\"images/e_0398_62bc248512f6.gif\" />",
-          "<img src=\"images/e_0399_bd1a4a04a507.gif\" />",
-          "<img src=\"images/e_0400_34c594ff27c3.gif\" />",
-          "<img src=\"images/e_0401_bee16a25e1d6.gif\" />"
+          "<img src=\"images/e_0185_62bc248512f6.gif\" />",
+          "<img src=\"images/e_0186_bd1a4a04a507.gif\" />",
+          "<img src=\"images/e_0187_34c594ff27c3.gif\" />",
+          "<img src=\"images/e_0188_bee16a25e1d6.gif\" />"
         ],
         "a": 1,
         "ex": "그림의 미분방정식은 <tex>\\frac{d^3 c}{dt^3}+5\\frac{d^2 c}{dt^2}+\\frac{dc}{dt}+2c=r(t)</tex>이므로, 상태변수를 <tex>x_1=c,\\ x_2=\\dot{c},\\ x_3=\\ddot{c}</tex>로 잡는다.<br>그러면 <tex>\\dot{x}_1=x_2</tex>, <tex>\\dot{x}_2=x_3</tex>, 그리고 최고차항을 옮겨 <tex>\\dot{x}_3=-2x_1-x_2-5x_3+r</tex>가 된다.<br>이 관계를 <tex>\\dot{x}=Ax+Bu</tex> 꼴로 배열하면 <tex>A=\\begin{bmatrix}0&1&0\\\\0&0&1\\\\-2&-1&-5\\end{bmatrix}</tex>이다.<br>마지막 행에 낮은 차수부터의 계수 <tex>2,\\ 1,\\ 5</tex>가 부호를 바꾸어 들어가는 위상변수 표준형이다."
@@ -800,24 +800,24 @@
       },
       {
         "n": 67,
-        "q": "그림과 같은 블록선도에서 C(s)/R(s) 값은?<br/><img src=\"images/e_0402_c4d53c2ca75e.gif\" />",
+        "q": "그림과 같은 블록선도에서 C(s)/R(s) 값은?<br/><img src=\"images/e_0189_c4d53c2ca75e.gif\" />",
         "o": [
-          "<img src=\"images/e_0403_d17ca0559b69.gif\" />",
-          "<img src=\"images/e_0404_0fa1339091e1.gif\" />",
-          "<img src=\"images/e_0405_ce7159743b76.gif\" />",
-          "<img src=\"images/e_0406_1465df3b0c09.gif\" />"
+          "<img src=\"images/e_0190_d17ca0559b69.gif\" />",
+          "<img src=\"images/e_0191_0fa1339091e1.gif\" />",
+          "<img src=\"images/e_0192_ce7159743b76.gif\" />",
+          "<img src=\"images/e_0193_1465df3b0c09.gif\" />"
         ],
         "a": 4,
         "ex": "그림에서 R(s)는 먼저 <tex>G_1</tex>을 지나 가산점의 (+)로 들어가고, 출력 C(s)가 같은 가산점의 (−)로 되먹임된다. 가산점의 출력은 <tex>\\dfrac{1}{G_1}</tex>과 <tex>G_2</tex>를 차례로 통과해 C(s)가 된다.<br>따라서 <tex>C=(G_1R-C)\\cdot\\dfrac{1}{G_1}\\cdot G_2</tex>이다.<br>정리하면 <tex>C\\left(1+\\dfrac{G_2}{G_1}\\right)=G_2R</tex>이므로 <tex>\\dfrac{C}{R}=\\dfrac{G_2}{1+\\dfrac{G_2}{G_1}}=\\dfrac{G_1G_2}{G_1+G_2}</tex>이다."
       },
       {
         "n": 68,
-        "q": "신호흐름선도에서 전달함수 C/R를 구하면?<br/><img src=\"images/e_0407_c69612615475.gif\" />",
+        "q": "신호흐름선도에서 전달함수 C/R를 구하면?<br/><img src=\"images/e_0194_c69612615475.gif\" />",
         "o": [
-          "<img src=\"images/e_0408_b5b76623cacf.gif\" />",
-          "<img src=\"images/e_0409_789c40f542dd.gif\" />",
-          "<img src=\"images/e_0410_c1b0ad198ffe.gif\" />",
-          "<img src=\"images/e_0411_9a52eb0e3554.gif\" />"
+          "<img src=\"images/e_0195_b5b76623cacf.gif\" />",
+          "<img src=\"images/e_0196_789c40f542dd.gif\" />",
+          "<img src=\"images/e_0197_c1b0ad198ffe.gif\" />",
+          "<img src=\"images/e_0198_9a52eb0e3554.gif\" />"
         ],
         "a": 2,
         "ex": "R에서 C까지 가는 전향경로는 <tex>a,\\ b,\\ c,\\ d,\\ e</tex>를 차례로 지나는 하나뿐이므로 <tex>P_1=abcde</tex>, <tex>\\Delta_1=1</tex>이다.<br>그림의 되돌아오는 가지는 두 개로, c의 앞뒤 마디를 잇는 이득 g의 작은 루프 <tex>L_1=cg</tex>와, b·c·d를 지난 뒤 f로 되돌아오는 큰 루프 <tex>L_2=bcdf</tex>이다. 두 루프는 마디를 공유하므로 비접촉 루프 항은 없다.<br>따라서 <tex>\\Delta=1-(cg+bcdf)</tex>이고, <tex>\\dfrac{C}{R}=\\dfrac{abcde}{1-cg-bcdf}</tex>이다."
@@ -860,7 +860,7 @@
       },
       {
         "n": 72,
-        "q": "R-L 직렬회로에서 스위치 S가 1번 위치에 오랫동안 있다가 t=0<sup>+</sup>에서 위치 2번으로 옮겨진 후, L/R[s] 후에 L에 흐르는 전류[A]는?<br/><img src=\"images/e_0412_486ca95f89db.gif\" />",
+        "q": "R-L 직렬회로에서 스위치 S가 1번 위치에 오랫동안 있다가 t=0<sup>+</sup>에서 위치 2번으로 옮겨진 후, L/R[s] 후에 L에 흐르는 전류[A]는?<br/><img src=\"images/e_0199_486ca95f89db.gif\" />",
         "o": [
           "E/R",
           "0.5E/R",
@@ -884,12 +884,12 @@
       },
       {
         "n": 74,
-        "q": "그림과 같은 4단자 회로망에서 하이브리드 파라미터 H<sub>11</sub>은?<br/><img src=\"images/e_0413_0c1a574a748d.gif\" />",
+        "q": "그림과 같은 4단자 회로망에서 하이브리드 파라미터 H<sub>11</sub>은?<br/><img src=\"images/e_0200_0c1a574a748d.gif\" />",
         "o": [
-          "<img src=\"images/e_0414_b46604b28783.gif\" />",
-          "<img src=\"images/e_0415_3f9fcd303cb6.gif\" />",
-          "<img src=\"images/e_0416_9aba9827b74d.gif\" />",
-          "<img src=\"images/e_0417_5c09922b805c.gif\" />"
+          "<img src=\"images/e_0201_b46604b28783.gif\" />",
+          "<img src=\"images/e_0202_3f9fcd303cb6.gif\" />",
+          "<img src=\"images/e_0203_9aba9827b74d.gif\" />",
+          "<img src=\"images/e_0204_5c09922b805c.gif\" />"
         ],
         "a": 3,
         "ex": "<tex>H_{11}</tex>은 출력단을 단락시킨 상태에서 본 입력 임피던스, 즉 <tex>H_{11}=\\left.\\dfrac{V_1}{I_1}\\right|_{V_2=0}</tex>이다.<br>그림에서 <tex>Z_1</tex>은 입력측 병렬가지, <tex>Z_3</tex>은 위쪽 직렬가지, <tex>Z_2</tex>는 출력측 병렬가지다. <tex>V_2=0</tex>으로 단락하면 <tex>Z_2</tex>는 양단이 이어져 없어지고, <tex>Z_3</tex>의 오른쪽 끝도 아래 도선에 붙는다.<br>따라서 입력에서 보면 <tex>Z_1</tex>과 <tex>Z_3</tex>가 병렬이 되어 <tex>H_{11}=\\dfrac{Z_1Z_3}{Z_1+Z_3}</tex>이다."
@@ -932,7 +932,7 @@
       },
       {
         "n": 78,
-        "q": "그림의 왜형파를 푸리에의 급수로 전개할 때, 옳은 것은?<br/><img src=\"images/e_0418_86235cbf361a.gif\" />",
+        "q": "그림의 왜형파를 푸리에의 급수로 전개할 때, 옳은 것은?<br/><img src=\"images/e_0205_86235cbf361a.gif\" />",
         "o": [
           "우수파만 포함한다.",
           "기수파만 포함한다.",
@@ -956,7 +956,7 @@
       },
       {
         "n": 80,
-        "q": "그림과 같이 R[Ω]의 저항을 Y결선으로 하여 단자의 a, b 및 c에 비대칭 3상 전압을 가할 때, a 단자의 중성점 N에 대한 전압은 약 몇 V 인가? (단, V<sub>ab</sub>=210V, V<sub>bc</sub>=-90-J180V, V<sub>ca</sub>=-120+J180V)<br/><img src=\"images/e_0419_e9cbdfbf30b8.gif\" />",
+        "q": "그림과 같이 R[Ω]의 저항을 Y결선으로 하여 단자의 a, b 및 c에 비대칭 3상 전압을 가할 때, a 단자의 중성점 N에 대한 전압은 약 몇 V 인가? (단, V<sub>ab</sub>=210V, V<sub>bc</sub>=-90-J180V, V<sub>ca</sub>=-120+J180V)<br/><img src=\"images/e_0206_e9cbdfbf30b8.gif\" />",
         "o": [
           "100",
           "116",
@@ -1196,7 +1196,7 @@
       },
       {
         "n": 100,
-        "q": "그림은 전력선 반송통신용 결합장치의 보안장치를 나타낸 것이다. S의 명칭으로 옳은 것은?<br/><img src=\"images/e_0392_93b2763e6f3b.gif\" />",
+        "q": "그림은 전력선 반송통신용 결합장치의 보안장치를 나타낸 것이다. S의 명칭으로 옳은 것은?<br/><img src=\"images/e_0179_93b2763e6f3b.gif\" />",
         "o": [
           "동축 케이블",
           "결합 콘덴서",
@@ -1229,12 +1229,12 @@
       },
       {
         "n": 2,
-        "q": "대지의 고유저항이 ρ(Ω·m)일 때 반지름 a(m)인 그림과 같은 반구 접지극의 접지저항(Ω)은?<br/><img src=\"images/e_0420_ff210e6fa671.gif\" />",
+        "q": "대지의 고유저항이 ρ(Ω·m)일 때 반지름 a(m)인 그림과 같은 반구 접지극의 접지저항(Ω)은?<br/><img src=\"images/e_0207_ff210e6fa671.gif\" />",
         "o": [
-          "<img src=\"images/e_0421_c64cebb62958.gif\" />",
-          "<img src=\"images/e_0422_865c2948d42d.gif\" />",
-          "<img src=\"images/e_0423_6b73e7705439.gif\" />",
-          "<img src=\"images/e_0424_04787dd6563a.gif\" />"
+          "<img src=\"images/e_0208_c64cebb62958.gif\" />",
+          "<img src=\"images/e_0209_865c2948d42d.gif\" />",
+          "<img src=\"images/e_0210_6b73e7705439.gif\" />",
+          "<img src=\"images/e_0211_04787dd6563a.gif\" />"
         ],
         "a": 2,
         "ex": "그림은 대지 표면에 반지름 <tex>a</tex>인 반구를 묻은 접지극으로, 전류가 반구 대칭으로 대지에 퍼져 나간다.<br>중심에서 거리 <tex>r</tex>인 곳의 전류 통과 면적이 반구 표면적 <tex>2\\pi r^{2}</tex>이므로 두께 <tex>dr</tex>인 껍질의 저항은 <tex>dR=\\frac{\\rho}{2\\pi r^{2}}dr</tex>이다.<br>이를 <tex>r=a</tex>부터 무한대까지 적분하면 <tex>R=\\int_{a}^{\\infty}\\frac{\\rho}{2\\pi r^{2}}dr=\\frac{\\rho}{2\\pi a}</tex>가 된다.<br>따라서 반구 접지극의 접지저항은 <tex>\\frac{\\rho}{2\\pi a}\\,[\\Omega]</tex>이다."
@@ -1793,7 +1793,7 @@
       },
       {
         "n": 49,
-        "q": "그림은 동기발전기의 구동 개념도이다. 그림에서 2를 발전기라 할 때 3의 명칭으로 적합한 것은?<br/><img src=\"images/e_0425_790ca6cdfff8.gif\" />",
+        "q": "그림은 동기발전기의 구동 개념도이다. 그림에서 2를 발전기라 할 때 3의 명칭으로 적합한 것은?<br/><img src=\"images/e_0212_790ca6cdfff8.gif\" />",
         "o": [
           "전동기",
           "여자기",
@@ -1949,7 +1949,7 @@
       },
       {
         "n": 62,
-        "q": "그림과 같은 논리회로는?<br/><img src=\"images/e_0426_c50816be1432.gif\" />",
+        "q": "그림과 같은 논리회로는?<br/><img src=\"images/e_0213_c50816be1432.gif\" />",
         "o": [
           "OR 회로",
           "AND 회로",
@@ -1961,7 +1961,7 @@
       },
       {
         "n": 63,
-        "q": "그림은 제어계와 그 제어계의 근궤적을 작도한 것이다. 이것으로부터 결정된 이득여유 값은?<br/><img src=\"images/e_0427_b4684e5d787d.gif\" />",
+        "q": "그림은 제어계와 그 제어계의 근궤적을 작도한 것이다. 이것으로부터 결정된 이득여유 값은?<br/><img src=\"images/e_0214_b4684e5d787d.gif\" />",
         "o": [
           "2",
           "4",
@@ -1973,12 +1973,12 @@
       },
       {
         "n": 64,
-        "q": "그림과 같은 스프링 시스템을 전기적 시스템으로 변환했을 때 이에 대응하는 회로는?<br/><img src=\"images/e_0428_0935211ad97b.gif\" />",
+        "q": "그림과 같은 스프링 시스템을 전기적 시스템으로 변환했을 때 이에 대응하는 회로는?<br/><img src=\"images/e_0215_0935211ad97b.gif\" />",
         "o": [
-          "<img src=\"images/e_0429_016547f3f834.gif\" />",
-          "<img src=\"images/e_0430_6cab9a23c777.gif\" />",
-          "<img src=\"images/e_0431_8b92824379d5.gif\" />",
-          "<img src=\"images/e_0432_43c6195a38d8.gif\" />"
+          "<img src=\"images/e_0216_016547f3f834.gif\" />",
+          "<img src=\"images/e_0217_6cab9a23c777.gif\" />",
+          "<img src=\"images/e_0218_8b92824379d5.gif\" />",
+          "<img src=\"images/e_0219_43c6195a38d8.gif\" />"
         ],
         "a": 3,
         "ex": "그림은 천장에 매단 스프링(스프링상수 <b>K</b>)에 질량 <b>M</b>이 달리고 아래로 힘 f(t)가 작용하는 계로, 댐퍼(점성마찰)는 그려져 있지 않다.<br>변위를 y(t)라 하면 운동방정식은 <tex>M\\frac{d^2 y}{dt^2}+K\\,y=f(t)</tex>이다.<br>힘-전압 대응(직렬 등가)에서는 f↔v, 속도 <tex>\\frac{dy}{dt}</tex>↔i 이므로 M↔L, K↔<tex>\\frac{1}{C}</tex>, 점성마찰↔R로 옮겨가고, 전기계 방정식은 <tex>L\\frac{di}{dt}+\\frac{1}{C}\\int i\\,dt=v(t)</tex>가 된다.<br>즉 질량은 인덕턴스, 스프링은 커패시턴스로 바뀌며 마찰요소가 없으니 저항은 나타나지 않는다.<br>따라서 대응 회로는 저항 없이 <b>C와 L만 직렬로 이어진 회로</b>이다."
@@ -1987,10 +1987,10 @@
         "n": 65,
         "q": "<tex>\\dfrac{d^2}{dt^2}c(t)+5\\dfrac{d}{dt}c(t)+4c(t)=r(t)</tex>와 같은 함수를 상태함수로 변환 하였다. 벡터 A, B의 값으로 적당한 것은?<br/><tex>\\dfrac{d}{dt}X(t)=AX(t)+Br(t)</tex>",
         "o": [
-          "<img src=\"images/e_0433_b04a12cc6f27.gif\" />",
-          "<img src=\"images/e_0434_109ce2ddfd69.gif\" />",
-          "<img src=\"images/e_0435_df57e4700609.gif\" />",
-          "<img src=\"images/e_0436_db8fd89d8340.gif\" />"
+          "<img src=\"images/e_0220_b04a12cc6f27.gif\" />",
+          "<img src=\"images/e_0221_109ce2ddfd69.gif\" />",
+          "<img src=\"images/e_0222_df57e4700609.gif\" />",
+          "<img src=\"images/e_0223_db8fd89d8340.gif\" />"
         ],
         "a": 3,
         "ex": "주어진 미분방정식은 <tex>\\frac{d^2}{dt^2}c(t)+5\\frac{d}{dt}c(t)+4c(t)=r(t)</tex>이다.<br>상태변수를 <tex>x_1=c(t)</tex>, <tex>x_2=\\frac{d}{dt}c(t)</tex>로 잡으면 <tex>\\dot{x}_1=x_2</tex>이고, 최고차항을 옮겨 <tex>\\dot{x}_2=-4x_1-5x_2+r(t)</tex>를 얻는다.<br>이를 <tex>\\dot{X}=AX+Br</tex> 꼴로 쓰면 계수가 그대로 행렬 성분이 된다.<br>따라서 <tex>A=\\begin{bmatrix}0&1\\\\-4&-5\\end{bmatrix}</tex>, <tex>B=\\begin{bmatrix}0\\\\1\\end{bmatrix}</tex>이다. 1행은 <tex>\\dot{x}_1=x_2</tex>를, 2행의 <tex>-4,\\;-5</tex>는 각각 c와 <tex>\\dot{c}</tex>의 계수를 부호를 바꿔 옮긴 값이다."
@@ -1999,10 +1999,10 @@
         "n": 66,
         "q": "전달함수 <tex>G(s)=\\dfrac{1}{s+1}</tex> 일 때, 이 계의 임펄스응답 c(t)를 나타내는 것은?(단, a는 상수이다.)",
         "o": [
-          "<img src=\"images/e_0437_0306b1527e0b.gif\" />",
-          "<img src=\"images/e_0438_a29ee1d36d17.gif\" />",
-          "<img src=\"images/e_0439_71a4bb3555e9.gif\" />",
-          "<img src=\"images/e_0440_489aaec6b188.gif\" />"
+          "<img src=\"images/e_0224_0306b1527e0b.gif\" />",
+          "<img src=\"images/e_0225_a29ee1d36d17.gif\" />",
+          "<img src=\"images/e_0226_71a4bb3555e9.gif\" />",
+          "<img src=\"images/e_0227_489aaec6b188.gif\" />"
         ],
         "a": 2,
         "ex": "그림의 전달함수는 <tex>G(s)=\\frac{1}{s+1}</tex>이다.<br>임펄스 입력은 <tex>r(t)=\\delta(t)</tex>, 즉 <tex>R(s)=1</tex>이므로 출력은 <tex>C(s)=G(s)\\cdot 1=\\frac{1}{s+1}</tex>이다.<br>역라플라스 변환하면 <tex>c(t)=e^{-t}</tex>이다.<br>이 응답은 <tex>t=0</tex>에서 값이 1이고 진동 없이 단조 감소하여 0으로 수렴하므로, 세로축 1에서 출발해 지수적으로 감쇠하는 곡선이 정답이다.<br>극이 <tex>s=-a</tex>인 일반형 <tex>G(s)=\\frac{1}{s+a}</tex>이어도 <tex>c(t)=e^{-at}</tex>이므로 시작값은 상수 a와 무관하게 항상 1이고, a는 감쇠 속도만 정한다."
@@ -2117,7 +2117,7 @@
       },
       {
         "n": 76,
-        "q": "그림(a)와 그림(b)가 역회로 관계에 있으려면 L의 값은 몇 mH 인가?<br/><img src=\"images/e_0441_cbeb3b11275b.gif\" />",
+        "q": "그림(a)와 그림(b)가 역회로 관계에 있으려면 L의 값은 몇 mH 인가?<br/><img src=\"images/e_0228_cbeb3b11275b.gif\" />",
         "o": [
           "1",
           "2",
@@ -2714,12 +2714,12 @@
       },
       {
         "n": 25,
-        "q": "그림과 같은 선로의 등가선간거리는 몇 m인가?<br/><img src=\"images/e_0442_4efed6f4afae.gif\" />",
+        "q": "그림과 같은 선로의 등가선간거리는 몇 m인가?<br/><img src=\"images/e_0229_4efed6f4afae.gif\" />",
         "o": [
           "5",
           "5√2",
-          "<img src=\"images/e_0443_704777baa866.gif\" />",
-          "<img src=\"images/e_0444_9688c5a30de3.gif\" />"
+          "<img src=\"images/e_0230_704777baa866.gif\" />",
+          "<img src=\"images/e_0231_9688c5a30de3.gif\" />"
         ],
         "a": 3,
         "ex": "그림에서 세 전선 A, B, C는 한 직선 위에 놓인 수평배열이고 이웃한 간격이 각각 5 m이므로 <tex>D_{AB}=5</tex>, <tex>D_{BC}=5</tex>, <tex>D_{CA}=10\\,\\mathrm{m}</tex>이다.<br>등가선간거리는 세 선간거리의 기하평균이므로 <tex>D_e=\\sqrt[3]{D_{AB}\\,D_{BC}\\,D_{CA}}=\\sqrt[3]{5\\times 5\\times 10}=\\sqrt[3]{250}</tex>이다.<br>이를 정리하면 <tex>\\sqrt[3]{125\\times 2}=5\\sqrt[3]{2}\\,\\mathrm{m}</tex>가 된다."
@@ -3146,12 +3146,12 @@
       },
       {
         "n": 61,
-        "q": "다음의 회로를 블록선도로 그리는 것 중 옳은 것은?<br/><img src=\"images/e_0445_ac3d2c16c16b.gif\" />",
+        "q": "다음의 회로를 블록선도로 그리는 것 중 옳은 것은?<br/><img src=\"images/e_0232_ac3d2c16c16b.gif\" />",
         "o": [
-          "<img src=\"images/e_0446_3e3f67620521.gif\" />",
-          "<img src=\"images/e_0447_e13876fb95aa.gif\" />",
-          "<img src=\"images/e_0448_47d7ccab3dcb.gif\" />",
-          "<img src=\"images/e_0449_b9e71943bd11.gif\" />"
+          "<img src=\"images/e_0233_3e3f67620521.gif\" />",
+          "<img src=\"images/e_0234_e13876fb95aa.gif\" />",
+          "<img src=\"images/e_0235_47d7ccab3dcb.gif\" />",
+          "<img src=\"images/e_0236_b9e71943bd11.gif\" />"
         ],
         "a": 1,
         "ex": "그림의 회로는 <tex>R</tex>과 <tex>L</tex>이 직렬로 이어져 전류 <tex>I</tex>가 두 소자에 공통으로 흐르고, 양단 전압 <tex>E</tex>는 두 소자의 전압강하를 합한 값이다.<br>따라서 <tex>E(s)=RI(s)+LsI(s)</tex>이므로, 입력 <tex>I(s)</tex>가 이득 <tex>R</tex>인 경로와 이득 <tex>Ls</tex>인 경로로 갈라진 뒤 두 출력이 가산점에서 모두 <tex>+</tex>로 더해져 <tex>E(s)</tex>가 되는 블록선도가 옳다.<br>가산점 부호가 <tex>-</tex>인 것은 전압강하의 합이라는 관계와 맞지 않고, 이득이 <tex>1/Ls</tex>인 것은 인덕터의 임피던스가 아니므로 성립하지 않는다."
@@ -3170,7 +3170,7 @@
       },
       {
         "n": 63,
-        "q": "다음 그림의 전달함수 Y(z)/R(z)는 다음 중 어느 것인가?<br/><img src=\"images/e_0450_dd7a9f3f441d.gif\" />",
+        "q": "다음 그림의 전달함수 Y(z)/R(z)는 다음 중 어느 것인가?<br/><img src=\"images/e_0237_dd7a9f3f441d.gif\" />",
         "o": [
           "G(z)z",
           "G(z)z<sup>-1</sup>",
@@ -3242,7 +3242,7 @@
       },
       {
         "n": 69,
-        "q": "그림과 같은 블록선도에서 전달함수 C(s)/R(s)를 구하면?<br/><img src=\"images/e_0451_4cb8beadd990.gif\" />",
+        "q": "그림과 같은 블록선도에서 전달함수 C(s)/R(s)를 구하면?<br/><img src=\"images/e_0238_4cb8beadd990.gif\" />",
         "o": [
           "1/8",
           "5/28",
@@ -3290,7 +3290,7 @@
       },
       {
         "n": 73,
-        "q": "그림과 같은 파형의 Laplace 변환은?<br/><img src=\"images/e_0452_a4290fdbf164.gif\" />",
+        "q": "그림과 같은 파형의 Laplace 변환은?<br/><img src=\"images/e_0239_a4290fdbf164.gif\" />",
         "o": [
           "<tex>\\dfrac{1}{2s^2}(1-e^{-4s}-se^{-4s})</tex>",
           "<tex>\\dfrac{1}{2s^2}(1-e^{-4s}-4e^{-4s})</tex>",
@@ -3326,7 +3326,7 @@
       },
       {
         "n": 76,
-        "q": "그림과 같은 파형의 파고율은?<br/><img src=\"images/e_0453_1e29258b2f29.gif\" />",
+        "q": "그림과 같은 파형의 파고율은?<br/><img src=\"images/e_0240_1e29258b2f29.gif\" />",
         "o": [
           "1",
           "1 / √2",
@@ -3338,7 +3338,7 @@
       },
       {
         "n": 77,
-        "q": "그림과 같이 10Ω의 저항에 권수비가 10:1의 결합회로를 연결했을 때 4단자 정수 A, B, C, D는?<br/><img src=\"images/e_0454_8dc243a51804.gif\" />",
+        "q": "그림과 같이 10Ω의 저항에 권수비가 10:1의 결합회로를 연결했을 때 4단자 정수 A, B, C, D는?<br/><img src=\"images/e_0241_8dc243a51804.gif\" />",
         "o": [
           "A=1, B=10, C=0, D=10",
           "A=10, B=1, C=0, D=10",
@@ -3350,7 +3350,7 @@
       },
       {
         "n": 78,
-        "q": "그림과 같은 RC 회로에서 스위치를 넣은 순간 전류는? (단, 초기조건은 0이다.)<br/><img src=\"images/e_0455_20f6cd7da785.gif\" />",
+        "q": "그림과 같은 RC 회로에서 스위치를 넣은 순간 전류는? (단, 초기조건은 0이다.)<br/><img src=\"images/e_0242_20f6cd7da785.gif\" />",
         "o": [
           "불변전류이다.",
           "진동전류이다.",
@@ -3362,7 +3362,7 @@
       },
       {
         "n": 79,
-        "q": "회로에서 저항 R에 흐르는 전류 I(A)는?<br/><img src=\"images/e_0456_0bb19ef7618d.gif\" />",
+        "q": "회로에서 저항 R에 흐르는 전류 I(A)는?<br/><img src=\"images/e_0243_0bb19ef7618d.gif\" />",
         "o": [
           "-1",
           "-2",
@@ -3434,7 +3434,7 @@
       },
       {
         "n": 85,
-        "q": "다음 그림에서 L<sub>1</sub>은 어떤 크기로 동작하는 기기의 명칭인가?<br/><img src=\"images/e_0457_250e30465e43.gif\" />",
+        "q": "다음 그림에서 L<sub>1</sub>은 어떤 크기로 동작하는 기기의 명칭인가?<br/><img src=\"images/e_0244_250e30465e43.gif\" />",
         "o": [
           "교류 1000V 이하에서 동작하는 단로기",
           "교류 1000V 이하에서 동작하는 피뢰기",
@@ -3695,12 +3695,12 @@
       },
       {
         "n": 6,
-        "q": "원형 선전류 I(A)의 중심축상 점 P의 자위(A)를 나타내는 식은? (단, θ는 점 P에서 원형전류를 바라보는 평면각이다.)<br/><img src=\"images/e_0464_b3be11a5dda0.gif\" />",
+        "q": "원형 선전류 I(A)의 중심축상 점 P의 자위(A)를 나타내는 식은? (단, θ는 점 P에서 원형전류를 바라보는 평면각이다.)<br/><img src=\"images/e_0251_b3be11a5dda0.gif\" />",
         "o": [
-          "<img src=\"images/e_0471_bb23b1e287d2.gif\" />",
-          "<img src=\"images/e_0472_920bfbfee3b1.gif\" />",
-          "<img src=\"images/e_0473_f2b21a808227.gif\" />",
-          "<img src=\"images/e_0474_762dbf54fcf7.gif\" />"
+          "<img src=\"images/e_0258_bb23b1e287d2.gif\" />",
+          "<img src=\"images/e_0259_920bfbfee3b1.gif\" />",
+          "<img src=\"images/e_0260_f2b21a808227.gif\" />",
+          "<img src=\"images/e_0261_762dbf54fcf7.gif\" />"
         ],
         "a": 1,
         "ex": "그림에서 점 P가 원형 코일의 테두리를 바라볼 때 만들어지는 원뿔의 반각이 <tex>\\theta</tex>로 표시되어 있다.<br>이 원뿔이 P에서 이루는 입체각은 <tex>\\omega = 2\\pi(1 - \\cos\\theta)</tex>이다.<br>원형 전류는 같은 자기모멘트를 갖는 판자석과 등가이므로 축상 점의 자위는 <tex>U = \\frac{I}{4\\pi}\\omega</tex>로 구한다.<br>대입하면 <tex>U = \\frac{I}{4\\pi} \\times 2\\pi(1-\\cos\\theta) = \\frac{I}{2}(1 - \\cos\\theta)</tex>이다."
@@ -3779,7 +3779,7 @@
       },
       {
         "n": 13,
-        "q": "그림과 같이 전류가 흐르는 반원형 도선이 평면 Z=0 상에 놓여 있다. 이 도선이 자속밀도 B = 0.6a<sub>x</sub> - 0.5a<sub>y</sub> + a<sub>z</sub>(Wb/m<sup>2</sup>)인 균일 자계 내에 놓여 있을 때 도선의 직선 부분에 작용하는 힘(N)은?<br/><img src=\"images/e_0458_74fde0d5f95d.gif\" />",
+        "q": "그림과 같이 전류가 흐르는 반원형 도선이 평면 Z=0 상에 놓여 있다. 이 도선이 자속밀도 B = 0.6a<sub>x</sub> - 0.5a<sub>y</sub> + a<sub>z</sub>(Wb/m<sup>2</sup>)인 균일 자계 내에 놓여 있을 때 도선의 직선 부분에 작용하는 힘(N)은?<br/><img src=\"images/e_0245_74fde0d5f95d.gif\" />",
         "o": [
           "4a<sub>x</sub> + 2.4a<sub>z</sub>",
           "4a<sub>x</sub> - 2.4a<sub>z</sub>",
@@ -4007,12 +4007,12 @@
       },
       {
         "n": 32,
-        "q": "임피던스 Z<sub>1</sub>, Z<sub>2</sub> 및 Z<sub>3</sub> 을 그림과 같이 접속한 선로의 A쪽에서 전압파 E가 진행해 왔을 때 접속점 B에서 무반사로 되기 위한 조건은?<br/><img src=\"images/e_0459_d0314a3fc416.gif\" />",
+        "q": "임피던스 Z<sub>1</sub>, Z<sub>2</sub> 및 Z<sub>3</sub> 을 그림과 같이 접속한 선로의 A쪽에서 전압파 E가 진행해 왔을 때 접속점 B에서 무반사로 되기 위한 조건은?<br/><img src=\"images/e_0246_d0314a3fc416.gif\" />",
         "o": [
           "Z<sub>1</sub> = Z<sub>2</sub> + Z<sub>3</sub>",
-          "<img src=\"images/e_0460_ede90b23f9cc.gif\" />",
-          "<img src=\"images/e_0461_9b178f9e620a.gif\" />",
-          "<img src=\"images/e_0462_f3d985b46ee4.gif\" />"
+          "<img src=\"images/e_0247_ede90b23f9cc.gif\" />",
+          "<img src=\"images/e_0248_9b178f9e620a.gif\" />",
+          "<img src=\"images/e_0249_f3d985b46ee4.gif\" />"
         ],
         "a": 3,
         "ex": "그림에서 진행파는 <tex>Z_1</tex>인 선로를 따라 A에서 B로 오고, 접속점 B에서 <tex>Z_2</tex>(B→C)와 <tex>Z_3</tex>(B→D) 두 선로로 갈라진다. 즉 B에서 본 전방측 임피던스는 <tex>Z_2</tex>와 <tex>Z_3</tex>의 병렬 합성이다.<br>무반사 조건은 접속점 앞뒤에서 본 임피던스가 같아야 하므로 <tex>Z_1=\\frac{Z_2Z_3}{Z_2+Z_3}</tex>이고, 양변의 역수를 취하면 <tex>\\frac{1}{Z_1}=\\frac{1}{Z_2}+\\frac{1}{Z_3}</tex>이다."
@@ -4295,7 +4295,7 @@
       },
       {
         "n": 56,
-        "q": "그림과 같은 회로에서 V(전원전압의 실효치)=100V, 점호각 a = 30°인 때의 부하 시의 직류전압 E<sub>d</sub><sub>a</sub>(V)는 약 얼마인가? (단, 전류가 연속하는 경우이다.)<br/><img src=\"images/e_0463_127f60d60df8.gif\" />",
+        "q": "그림과 같은 회로에서 V(전원전압의 실효치)=100V, 점호각 a = 30°인 때의 부하 시의 직류전압 E<sub>d</sub><sub>a</sub>(V)는 약 얼마인가? (단, 전류가 연속하는 경우이다.)<br/><img src=\"images/e_0250_127f60d60df8.gif\" />",
         "o": [
           "90",
           "86",
@@ -4355,7 +4355,7 @@
       },
       {
         "n": 61,
-        "q": "다음의 신호 흐름 선도를 메이슨의 공식을 이용하여 전달함수를 구하고자 한다. 이 신호흐름 선도에서 루프(Loop)는 몇 개 인가?<br/><img src=\"images/e_0465_e56c37b53b48.gif\" />",
+        "q": "다음의 신호 흐름 선도를 메이슨의 공식을 이용하여 전달함수를 구하고자 한다. 이 신호흐름 선도에서 루프(Loop)는 몇 개 인가?<br/><img src=\"images/e_0252_e56c37b53b48.gif\" />",
         "o": [
           "0",
           "1",
@@ -4451,12 +4451,12 @@
       },
       {
         "n": 69,
-        "q": "다음의 신호 흐름 선도에서 C/R는?<br/><img src=\"images/e_0466_167d98eefa02.gif\" />",
+        "q": "다음의 신호 흐름 선도에서 C/R는?<br/><img src=\"images/e_0253_167d98eefa02.gif\" />",
         "o": [
-          "<img src=\"images/e_0467_d94fcdff415e.gif\" />",
-          "<img src=\"images/e_0468_9235f6634108.gif\" />",
-          "<img src=\"images/e_0469_d8872f916e48.gif\" />",
-          "<img src=\"images/e_0470_2c0d4180f0b4.gif\" />"
+          "<img src=\"images/e_0254_d94fcdff415e.gif\" />",
+          "<img src=\"images/e_0255_9235f6634108.gif\" />",
+          "<img src=\"images/e_0256_d8872f916e48.gif\" />",
+          "<img src=\"images/e_0257_2c0d4180f0b4.gif\" />"
         ],
         "a": 1,
         "ex": "그림에서 <tex>R</tex>에서 <tex>C</tex>로 가는 전향 경로는 두 개다. 가로 주경로를 그대로 따라가는 <tex>P_1=1\\cdot G_1\\cdot 1\\cdot 1=G_1</tex>과, 두 번째 마디에서 위쪽 곡선을 타고 네 번째 마디로 건너뛰는 <tex>P_2=1\\cdot G_2\\cdot 1=G_2</tex>이다.<br>폐루프는 <tex>G_1</tex>이 도착한 마디에서 아래쪽 곡선 <tex>H_1</tex>을 타고 되돌아오는 하나뿐이고, 루프이득이 <tex>G_1H_1</tex>이므로 <tex>\\Delta=1-G_1H_1</tex>이다.<br>두 전향 경로 모두 이 루프와 마디를 공유하므로 <tex>\\Delta_1=\\Delta_2=1</tex>이고,<br><tex>\\frac{C}{R}=\\frac{G_1+G_2}{1-G_1H_1}</tex>"
@@ -4511,7 +4511,7 @@
       },
       {
         "n": 74,
-        "q": "회로에서 V = 10V, R = 10Ω, L =1H, C = 10μF 그리고 V<sub>C</sub>(0) = 0 일 때 스위치 K를 닫은 직후 전류의 변화율 <img src=\"images/e_0476_f9aa2ade0275.gif\" /> 의 값(A/sec)은?<br/><img src=\"images/e_0475_8ed9cc2cf5b8.gif\" />",
+        "q": "회로에서 V = 10V, R = 10Ω, L =1H, C = 10μF 그리고 V<sub>C</sub>(0) = 0 일 때 스위치 K를 닫은 직후 전류의 변화율 <img src=\"images/e_0263_f9aa2ade0275.gif\" /> 의 값(A/sec)은?<br/><img src=\"images/e_0262_8ed9cc2cf5b8.gif\" />",
         "o": [
           "0",
           "1",
@@ -4547,7 +4547,7 @@
       },
       {
         "n": 77,
-        "q": "정현파 교류 V = V<sub>m</sub>sinωt 의 전압을 반파정류하였을 때의 실효값은 몇 V인가?<br/><img src=\"images/e_0477_40ebf3fde3f5.gif\" />",
+        "q": "정현파 교류 V = V<sub>m</sub>sinωt 의 전압을 반파정류하였을 때의 실효값은 몇 V인가?<br/><img src=\"images/e_0264_40ebf3fde3f5.gif\" />",
         "o": [
           "V<sub>m</sub> / √2",
           "V<sub>m</sub> / 2",
@@ -4559,12 +4559,12 @@
       },
       {
         "n": 78,
-        "q": "회로망 출력단자 a-b에서 바라본 등가 임피던스는? (단, V<sub>1</sub>=6V, V<sub>2</sub>=3V, I<sub>1</sub>=10A, R<sub>1</sub>=15Ω, R<sub>2</sub>=10Ω, L=2H, jω=s 이다.)<br/><img src=\"images/e_0478_fc4be2194880.gif\" />",
+        "q": "회로망 출력단자 a-b에서 바라본 등가 임피던스는? (단, V<sub>1</sub>=6V, V<sub>2</sub>=3V, I<sub>1</sub>=10A, R<sub>1</sub>=15Ω, R<sub>2</sub>=10Ω, L=2H, jω=s 이다.)<br/><img src=\"images/e_0265_fc4be2194880.gif\" />",
         "o": [
           "s + 15",
           "2s + 6",
-          "<img src=\"images/e_0479_8c185557c7fa.gif\" />",
-          "<img src=\"images/e_0480_add47e88820b.gif\" />"
+          "<img src=\"images/e_0266_8c185557c7fa.gif\" />",
+          "<img src=\"images/e_0267_add47e88820b.gif\" />"
         ],
         "a": 2,
         "ex": "등가 임피던스는 전압원을 단락, 전류원을 개방하고 a-b에서 들여다본 값이다.<br><tex>I_1</tex>을 개방하면 위쪽 가지가 끊어져, a단자에서는 <tex>L</tex>을 지나 <tex>R_2</tex>가 붙은 마디에 이른다. 이 마디에서 b까지 가는 길은 <tex>R_2</tex>를 통하는 경로와, 단락된 <tex>V_2</tex>를 지나 <tex>R_1</tex>과 단락된 <tex>V_1</tex>을 통하는 경로 두 가지이므로 <tex>R_1</tex>과 <tex>R_2</tex>는 병렬이다.<br><tex>R_1\\parallel R_2=\\frac{15\\times10}{15+10}=6\\,[\\Omega]</tex>, <tex>Z_L=sL=2s</tex><br><tex>Z_{ab}=2s+6</tex>"
@@ -4976,7 +4976,7 @@
       },
       {
         "n": 12,
-        "q": "그림과 같이 평행한 무한장 직선도선에 I(A), 4I(A)인 전류가 흐른다. 두 선 사이의 점 P에서 자계의 세기가 0이라고 하면 a/b 는?<br/><img src=\"images/e_0481_b0a5f38503f8.gif\" />",
+        "q": "그림과 같이 평행한 무한장 직선도선에 I(A), 4I(A)인 전류가 흐른다. 두 선 사이의 점 P에서 자계의 세기가 0이라고 하면 a/b 는?<br/><img src=\"images/e_0268_b0a5f38503f8.gif\" />",
         "o": [
           "2",
           "4",
@@ -5288,12 +5288,12 @@
       },
       {
         "n": 38,
-        "q": "그림과 같은 2기 계통에 있어서 발전기에서 전동기로 전달되는 전력 P는? (단, X=X<sub>G</sub>+X<sub>L</sub>+X<sub>M</sub> 이고 E<sub>G</sub>, E<sub>M</sub>은 각각 발전기및 전동기의 유기기전력, δ는 E<sub>G</sub>와 E<sub>M</sub>간의 상차각이다.)<br/><img src=\"images/e_0482_d442ada787a2.gif\" />",
+        "q": "그림과 같은 2기 계통에 있어서 발전기에서 전동기로 전달되는 전력 P는? (단, X=X<sub>G</sub>+X<sub>L</sub>+X<sub>M</sub> 이고 E<sub>G</sub>, E<sub>M</sub>은 각각 발전기및 전동기의 유기기전력, δ는 E<sub>G</sub>와 E<sub>M</sub>간의 상차각이다.)<br/><img src=\"images/e_0269_d442ada787a2.gif\" />",
         "o": [
-          "<img src=\"images/e_0483_8eee9100df70.gif\" />",
-          "<img src=\"images/e_0484_9744829cd502.gif\" />",
-          "<img src=\"images/e_0485_0e12fa944a95.gif\" />",
-          "<img src=\"images/e_0486_fce4ed719ff2.gif\" />"
+          "<img src=\"images/e_0270_8eee9100df70.gif\" />",
+          "<img src=\"images/e_0271_9744829cd502.gif\" />",
+          "<img src=\"images/e_0272_0e12fa944a95.gif\" />",
+          "<img src=\"images/e_0273_fce4ed719ff2.gif\" />"
         ],
         "a": 2,
         "ex": "그림은 발전기 기전력 <tex>E_G</tex>와 전동기 기전력 <tex>E_M</tex> 사이에 <tex>X_G</tex>, <tex>X_L</tex>, <tex>X_M</tex>이 직렬로 놓인 회로이므로 전체 리액턴스는 <tex>X=X_G+X_L+X_M</tex> 하나로 묶인다.<br>저항을 무시한 순리액턴스 선로에서 두 기전력 사이로 전달되는 전력은 <tex>P=\\frac{E_G E_M}{X}\\sin\\delta</tex>이다.<br>상차각이 <tex>\\delta=90^\\circ</tex>일 때 최대전력 <tex>\\frac{E_G E_M}{X}</tex>가 되고 <tex>\\delta=0</tex>이면 전력이 전달되지 않으므로 <tex>\\cos\\delta</tex> 형태는 성립하지 않는다."
@@ -5420,7 +5420,7 @@
       },
       {
         "n": 49,
-        "q": "그림은 전원전압 및 주파수가 일정할 때의 다상 유도전동기의 특성을 표시하는 곡선이다. 1차 전류를 나타내는 곡선은 몇 번 곡선인가?<br/><img src=\"images/e_0487_89fd5c909e5b.gif\" />",
+        "q": "그림은 전원전압 및 주파수가 일정할 때의 다상 유도전동기의 특성을 표시하는 곡선이다. 1차 전류를 나타내는 곡선은 몇 번 곡선인가?<br/><img src=\"images/e_0274_89fd5c909e5b.gif\" />",
         "o": [
           "(1)",
           "(2)",
@@ -5564,24 +5564,24 @@
       },
       {
         "n": 61,
-        "q": "다음 회로망에서 입력전압을 V<sub>1</sub>(t), 출력전압을 V<sub>2</sub>(t) 라 할 때, <img src=\"images/e_0493_188e4f14fe9f.gif\" /> 에 대한 고유주파수 ω<sub>n</sub>과 제동비 <img src=\"images/e_0494_026c861eccc9.gif\" /> 의 값은? (단, R=100Ω, L=2H, C=200μF이고, 모든 초기전하는 0이다.)<br/><img src=\"images/e_0488_bbe889fa4a6e.gif\" />",
+        "q": "다음 회로망에서 입력전압을 V<sub>1</sub>(t), 출력전압을 V<sub>2</sub>(t) 라 할 때, <img src=\"images/e_0280_188e4f14fe9f.gif\" /> 에 대한 고유주파수 ω<sub>n</sub>과 제동비 <img src=\"images/e_0281_026c861eccc9.gif\" /> 의 값은? (단, R=100Ω, L=2H, C=200μF이고, 모든 초기전하는 0이다.)<br/><img src=\"images/e_0275_bbe889fa4a6e.gif\" />",
         "o": [
-          "ω<sub>n</sub>=50, <img src=\"images/e_0489_7d7ecbd400a5.gif\" /> = 0.5",
-          "ω<sub>n</sub>=50, <img src=\"images/e_0490_66d8ed605066.gif\" /> = 0.7",
-          "ω<sub>n</sub>=250, <img src=\"images/e_0491_c2d73c1d2beb.gif\" /> = 0.5",
-          "ω<sub>n</sub>=250, <img src=\"images/e_0492_cf72041effb0.gif\" /> = 0.7"
+          "ω<sub>n</sub>=50, <img src=\"images/e_0276_7d7ecbd400a5.gif\" /> = 0.5",
+          "ω<sub>n</sub>=50, <img src=\"images/e_0277_66d8ed605066.gif\" /> = 0.7",
+          "ω<sub>n</sub>=250, <img src=\"images/e_0278_c2d73c1d2beb.gif\" /> = 0.5",
+          "ω<sub>n</sub>=250, <img src=\"images/e_0279_cf72041effb0.gif\" /> = 0.7"
         ],
         "a": 1,
         "ex": "그림은 <tex>V_1(t)</tex>에 <tex>R</tex>, <tex>L</tex>, <tex>C</tex>가 직렬로 연결되고 출력 <tex>V_2(t)</tex>를 커패시터 양단에서 얻는 회로이다.<br>따라서 전달함수는 <tex>\\frac{V_2(s)}{V_1(s)}=\\frac{\\frac{1}{Cs}}{R+Ls+\\frac{1}{Cs}}=\\frac{\\frac{1}{LC}}{s^2+\\frac{R}{L}s+\\frac{1}{LC}}</tex>이고, 이를 표준형 <tex>\\frac{\\omega_n^2}{s^2+2\\zeta\\omega_n s+\\omega_n^2}</tex>과 비교한다.<br><tex>\\omega_n=\\frac{1}{\\sqrt{LC}}=\\frac{1}{\\sqrt{2 \\times 200 \\times 10^{-6}}}=50</tex>이고, <tex>\\frac{R}{L}=\\frac{100}{2}=50=2\\zeta\\omega_n</tex>에서 <tex>\\zeta=\\frac{50}{2 \\times 50}=0.5</tex>이다."
       },
       {
         "n": 62,
-        "q": "다음 신호 흐름선도의 일반식은?<br/><img src=\"images/e_0495_42fe4862c8f7.gif\" />",
+        "q": "다음 신호 흐름선도의 일반식은?<br/><img src=\"images/e_0282_42fe4862c8f7.gif\" />",
         "o": [
-          "<img src=\"images/e_0496_93a37192f849.gif\" />",
-          "<img src=\"images/e_0497_e3d671562ed6.gif\" />",
-          "<img src=\"images/e_0498_b3207bc6fbfc.gif\" />",
-          "<img src=\"images/e_0499_adaf7c05d151.gif\" />"
+          "<img src=\"images/e_0283_93a37192f849.gif\" />",
+          "<img src=\"images/e_0284_e3d671562ed6.gif\" />",
+          "<img src=\"images/e_0285_b3207bc6fbfc.gif\" />",
+          "<img src=\"images/e_0286_adaf7c05d151.gif\" />"
         ],
         "a": 4,
         "ex": "그림에서 입력 마디부터 출력 마디까지 이어지는 전향경로는 <tex>a</tex>, <tex>b</tex>, <tex>c</tex>를 차례로 지나는 하나뿐이므로 전향경로 이득은 <tex>abc</tex>이다.<br>세 번째 마디에서 두 번째 마디로 되돌아오는 가지 <tex>d</tex>가 그려져 있어, <tex>b</tex>와 <tex>d</tex>가 하나의 폐루프를 이루고 루프이득은 <tex>bd</tex>이다.<br>루프가 이것 하나뿐이므로 <tex>\\Delta = 1 - bd</tex>이고, 전향경로가 이 루프와 접하므로 <tex>\\Delta_1 = 1</tex>이다.<br>따라서 <tex>G = \\frac{abc}{1-bd}</tex>이다."
@@ -5612,7 +5612,7 @@
       },
       {
         "n": 65,
-        "q": "다음의 블록선도에서 특성방정식의 근은?<br/><img src=\"images/e_0500_75558f65c893.gif\" />",
+        "q": "다음의 블록선도에서 특성방정식의 근은?<br/><img src=\"images/e_0287_75558f65c893.gif\" />",
         "o": [
           "-2, -5",
           "2, 5",
@@ -5650,17 +5650,17 @@
         "n": 68,
         "q": "블록선도 변환이 틀린 것은?",
         "o": [
-          "<img src=\"images/e_0501_87ae42498b45.gif\" />",
-          "<img src=\"images/e_0502_7eb121422920.gif\" />",
-          "<img src=\"images/e_0503_dc0b6f33690f.gif\" />",
-          "<img src=\"images/e_0504_840b201d3619.gif\" />"
+          "<img src=\"images/e_0288_87ae42498b45.gif\" />",
+          "<img src=\"images/e_0289_7eb121422920.gif\" />",
+          "<img src=\"images/e_0290_dc0b6f33690f.gif\" />",
+          "<img src=\"images/e_0291_840b201d3619.gif\" />"
         ],
         "a": 4,
         "ex": "가합점이 블록 뒤에 있어 <tex>X_3 = GX_1 + X_2</tex>인 회로를, 가합점을 블록 앞으로 옮기면서 <tex>X_2</tex> 경로에 <tex>G</tex>를 넣은 변환은 <tex>X_3 = G(X_1 + GX_2) = GX_1 + G^2X_2</tex>가 되어 <tex>X_2</tex>항이 <tex>G</tex>배만큼 어긋난다.<br>옳게 옮기려면 <tex>X_2</tex> 경로에 <tex>\\frac{1}{G}</tex>를 넣어 <tex>G\\left(X_1 + \\frac{X_2}{G}\\right) = GX_1 + X_2</tex>가 되게 해야 한다.<br>나머지 세 변환은 모두 성립한다. 가합점을 블록 뒤로 옮길 때 <tex>X_2</tex> 경로에 <tex>G</tex>를 넣으면 <tex>(X_1+X_2)G = GX_1+GX_2</tex>로 같고, 인출점을 블록 앞으로 옮길 때는 <tex>G</tex>를, 뒤로 옮길 때는 <tex>\\frac{1}{G}</tex>를 넣으면 뽑아내는 신호가 그대로 보존된다."
       },
       {
         "n": 69,
-        "q": "그림의 시퀀스 회로에서 전자접촉기 X에 의한 A접점(Normal open contact)의 사용 목적은?<br/><img src=\"images/e_0505_c7944bba4fbb.gif\" />",
+        "q": "그림의 시퀀스 회로에서 전자접촉기 X에 의한 A접점(Normal open contact)의 사용 목적은?<br/><img src=\"images/e_0292_c7944bba4fbb.gif\" />",
         "o": [
           "자기유지회로",
           "지연회로",
@@ -5696,12 +5696,12 @@
       },
       {
         "n": 72,
-        "q": "회로에서 4단자 정수 A, B, C, D의 값은?<br/><img src=\"images/e_0506_f67ee925d1ce.gif\" />",
+        "q": "회로에서 4단자 정수 A, B, C, D의 값은?<br/><img src=\"images/e_0293_f67ee925d1ce.gif\" />",
         "o": [
-          "<img src=\"images/e_0507_312bf63a4e07.gif\" />",
-          "<img src=\"images/e_0508_43f7e44a029a.gif\" />",
-          "<img src=\"images/e_0509_4233a69e822f.gif\" />",
-          "<img src=\"images/e_0510_86f02bd8a063.gif\" />"
+          "<img src=\"images/e_0294_312bf63a4e07.gif\" />",
+          "<img src=\"images/e_0295_43f7e44a029a.gif\" />",
+          "<img src=\"images/e_0296_4233a69e822f.gif\" />",
+          "<img src=\"images/e_0297_86f02bd8a063.gif\" />"
         ],
         "a": 4,
         "ex": "그림은 입력단 쪽에 <tex>Z_C</tex>가 병렬, 가운데에 <tex>Z_A</tex>가 직렬, 출력단 쪽에 <tex>Z_B</tex>가 병렬로 붙은 <tex>\\pi</tex>형 회로이다.<br>입력에서 출력 순서로 4단자 행렬을 곱하면 <tex>\\begin{bmatrix} 1 & 0 \\\\ \\frac{1}{Z_C} & 1 \\end{bmatrix}\\begin{bmatrix} 1 & Z_A \\\\ 0 & 1 \\end{bmatrix}\\begin{bmatrix} 1 & 0 \\\\ \\frac{1}{Z_B} & 1 \\end{bmatrix}</tex>이다.<br>이를 계산하면 <tex>A = 1 + \\frac{Z_A}{Z_B}</tex>, <tex>B = Z_A</tex>이고 <tex>D = 1 + \\frac{Z_A}{Z_C}</tex>이다.<br>남은 성분은 <tex>C = \\frac{1}{Z_B} + \\frac{1}{Z_C} + \\frac{Z_A}{Z_B Z_C} = \\frac{Z_A + Z_B + Z_C}{Z_B Z_C}</tex>이다."
@@ -5720,7 +5720,7 @@
       },
       {
         "n": 74,
-        "q": "그림과 같은 순 저항회로에서 대칭 3상 전압을 가할 때 각 선에 흐르는 전류가 같으려면 R의 값은 몇 Ω 인가?<br/><img src=\"images/e_0511_abfb6a2eee70.gif\" />",
+        "q": "그림과 같은 순 저항회로에서 대칭 3상 전압을 가할 때 각 선에 흐르는 전류가 같으려면 R의 값은 몇 Ω 인가?<br/><img src=\"images/e_0298_abfb6a2eee70.gif\" />",
         "o": [
           "8",
           "12",
@@ -5732,12 +5732,12 @@
       },
       {
         "n": 75,
-        "q": "그림과 같은 RC 저역통과 필터회로에 단위 임펄스를 입력으로 가했을 때 응답 h(t)는?<br/><img src=\"images/e_0512_8adbbb8687a0.gif\" />",
+        "q": "그림과 같은 RC 저역통과 필터회로에 단위 임펄스를 입력으로 가했을 때 응답 h(t)는?<br/><img src=\"images/e_0299_8adbbb8687a0.gif\" />",
         "o": [
-          "<img src=\"images/e_0513_cb421f1ffa54.gif\" />",
-          "<img src=\"images/e_0514_32545bde6433.gif\" />",
-          "<img src=\"images/e_0515_095b4d97f67e.gif\" />",
-          "<img src=\"images/e_0516_e86f53235300.gif\" />"
+          "<img src=\"images/e_0300_cb421f1ffa54.gif\" />",
+          "<img src=\"images/e_0301_32545bde6433.gif\" />",
+          "<img src=\"images/e_0302_095b4d97f67e.gif\" />",
+          "<img src=\"images/e_0303_e86f53235300.gif\" />"
         ],
         "a": 2,
         "ex": "그림에서 <tex>R</tex>가 직렬로 들어가고 <tex>C</tex>가 병렬로 붙어 출력을 커패시터 양단에서 뽑고 있다.<br>분압으로 전달함수를 구하면 <tex>H(s) = \\frac{\\frac{1}{sC}}{R + \\frac{1}{sC}} = \\frac{1}{1 + sRC} = \\frac{\\frac{1}{RC}}{s + \\frac{1}{RC}}</tex>이다.<br>단위 임펄스 <tex>\\delta(t)</tex>의 라플라스 변환이 <tex>1</tex>이므로 출력의 라플라스 변환은 <tex>H(s)</tex> 자체가 되고, 임펄스응답은 전달함수의 역변환이다.<br>따라서 <tex>h(t) = \\frac{1}{RC}e^{-\\frac{t}{RC}}</tex>이다."
@@ -6269,7 +6269,7 @@
       },
       {
         "n": 19,
-        "q": "정전용량이 1μF 이고 판의 간격이 d인 공기콘덴서가 있다. 두께 <img src=\"images/e_0518_3e047e89667a.gif\" /> , 비유전율 ε<sub>r</sub>=2 유전체를 그 콘덴서의 한 전극면에 접촉하여 넣었을 때 전체의 정전용량(μF)은?<br/><img src=\"images/e_0517_ee6906b85343.gif\" />",
+        "q": "정전용량이 1μF 이고 판의 간격이 d인 공기콘덴서가 있다. 두께 <img src=\"images/e_0305_3e047e89667a.gif\" /> , 비유전율 ε<sub>r</sub>=2 유전체를 그 콘덴서의 한 전극면에 접촉하여 넣었을 때 전체의 정전용량(μF)은?<br/><img src=\"images/e_0304_ee6906b85343.gif\" />",
         "o": [
           "2",
           "1/2",
@@ -6641,7 +6641,7 @@
       },
       {
         "n": 50,
-        "q": "그림은 여러 직류전동기의 속도 특성곡선을 나타낸 것이다. 1부터 4까지 차례로 옳은 것은?<br/><img src=\"images/e_0519_9ae39c2f0bf8.gif\" />",
+        "q": "그림은 여러 직류전동기의 속도 특성곡선을 나타낸 것이다. 1부터 4까지 차례로 옳은 것은?<br/><img src=\"images/e_0306_9ae39c2f0bf8.gif\" />",
         "o": [
           "차동복권, 분권, 가동복권, 직권",
           "직권, 가동복권, 분권, 차동복권",
@@ -6689,7 +6689,7 @@
       },
       {
         "n": 54,
-        "q": "그림과 같은 변압기 회로에서 부하 R<sub>2</sub>에 공급되는 전력이 최대로 되는 변압기의 권수비 a는?<br/><img src=\"images/e_0520_9e9aec64aaf1.gif\" />",
+        "q": "그림과 같은 변압기 회로에서 부하 R<sub>2</sub>에 공급되는 전력이 최대로 되는 변압기의 권수비 a는?<br/><img src=\"images/e_0307_9e9aec64aaf1.gif\" />",
         "o": [
           "√5",
           "√10",
@@ -6773,7 +6773,7 @@
       },
       {
         "n": 61,
-        "q": "그림의 벡터 궤적을 갖는 계의 주파수 전달함수는?<br/><img src=\"images/e_0521_3a08df7cad0a.gif\" />",
+        "q": "그림의 벡터 궤적을 갖는 계의 주파수 전달함수는?<br/><img src=\"images/e_0308_3a08df7cad0a.gif\" />",
         "o": [
           "<tex>\\dfrac{1}{j\\omega+1}</tex>",
           "<tex>\\dfrac{1}{j2\\omega+1}</tex>",
@@ -6823,10 +6823,10 @@
         "n": 65,
         "q": "상태공간 표현식 <tex>\\dot{x}=Ax+Bu,\\quad y=Cx</tex> 로 표현되는 선형 시스템에서 <tex>A=\\begin{bmatrix}0&1&0\\\\0&0&1\\\\-2&-9&-8\\end{bmatrix}</tex> , <tex>B=\\begin{bmatrix}0\\\\0\\\\5\\end{bmatrix}</tex> , C = [1 0 0], D = 0, <tex>x=\\begin{bmatrix}x_{1}\\\\x_{2}\\\\x_{3}\\end{bmatrix}</tex> 이면 시스템 전달함수 <tex>\\dfrac{Y(s)}{U(s)}</tex> 는?",
         "o": [
-          "<img src=\"images/e_0522_ecf48e305dd8.gif\" />",
-          "<img src=\"images/e_0523_d32021651d65.gif\" />",
-          "<img src=\"images/e_0524_6b97abf4be22.gif\" />",
-          "<img src=\"images/e_0525_cd77583c584f.gif\" />"
+          "<img src=\"images/e_0309_ecf48e305dd8.gif\" />",
+          "<img src=\"images/e_0310_d32021651d65.gif\" />",
+          "<img src=\"images/e_0311_6b97abf4be22.gif\" />",
+          "<img src=\"images/e_0312_cd77583c584f.gif\" />"
         ],
         "a": 3,
         "ex": "그림의 <tex>A</tex>는 마지막 행에만 계수가 있는 제어표준형이므로 상태방정식은 <tex>\\dot{x}_1=x_2</tex>, <tex>\\dot{x}_2=x_3</tex>, <tex>\\dot{x}_3=-2x_1-9x_2-8x_3+5u</tex>이고 <tex>C=[1\\ 0\\ 0]</tex>에서 <tex>y=x_1</tex>이다.<br>이를 <tex>y</tex>만의 미분방정식으로 정리하면 <tex>y^{(3)}+8y''+9y'+2y=5u</tex>이다.<br>양변을 라플라스 변환하면 <tex>G(s)=\\frac{Y(s)}{U(s)}=\\frac{5}{s^3+8s^2+9s+2}</tex>이다.<br>분모는 <tex>|sI-A|</tex>인 특성방정식이고 분자의 5는 <tex>B</tex>의 성분에서 그대로 나온 값이다."
@@ -6845,24 +6845,24 @@
       },
       {
         "n": 67,
-        "q": "그림의 블록선도에 대한 전달함수 C/R는?<br/><img src=\"images/e_0526_2ddb6e265664.gif\" />",
+        "q": "그림의 블록선도에 대한 전달함수 C/R는?<br/><img src=\"images/e_0313_2ddb6e265664.gif\" />",
         "o": [
-          "<img src=\"images/e_0527_2ee8dc958f6e.gif\" />",
-          "<img src=\"images/e_0528_0aebe834a232.gif\" />",
-          "<img src=\"images/e_0529_76d818ee918f.gif\" />",
-          "<img src=\"images/e_0530_bd85120eb7ea.gif\" />"
+          "<img src=\"images/e_0314_2ee8dc958f6e.gif\" />",
+          "<img src=\"images/e_0315_0aebe834a232.gif\" />",
+          "<img src=\"images/e_0316_76d818ee918f.gif\" />",
+          "<img src=\"images/e_0317_bd85120eb7ea.gif\" />"
         ],
         "a": 3,
         "ex": "그림에서 순방향 경로는 <tex>R \\to G_1 \\to G_2 \\to G_3 \\to C</tex> 하나뿐이므로 경로이득은 <tex>G_1G_2G_3</tex>이다.<br>피드백은 두 개로, 출력 <tex>C</tex>에서 인출되어 <tex>G_2</tex> 앞 가산점에 부호 (-)로 들어가는 경로의 루프이득이 <tex>-G_2G_3</tex>이고, <tex>G_2</tex>와 <tex>G_3</tex> 사이에서 인출되어 <tex>G_4</tex>를 거쳐 <tex>G_1</tex> 앞 가산점에 부호 (-)로 들어가는 경로의 루프이득이 <tex>-G_1G_2G_4</tex>이다.<br>두 루프는 <tex>G_2</tex>를 공유해 서로 닿아 있으므로 곱 항이 생기지 않아 <tex>\\frac{C}{R}=\\frac{G_1G_2G_3}{1+G_2G_3+G_1G_2G_4}</tex>가 된다."
       },
       {
         "n": 68,
-        "q": "신호흐름선도의 전달함수 <img src=\"images/e_0536_62bca17f6d1a.gif\" /> 로 옳은 것은?<br/><img src=\"images/e_0531_bf12bf1e30a8.gif\" />",
+        "q": "신호흐름선도의 전달함수 <img src=\"images/e_0323_62bca17f6d1a.gif\" /> 로 옳은 것은?<br/><img src=\"images/e_0318_bf12bf1e30a8.gif\" />",
         "o": [
-          "<img src=\"images/e_0532_e47b42d36de6.gif\" />",
-          "<img src=\"images/e_0533_68b78884f5ce.gif\" />",
-          "<img src=\"images/e_0534_05a27c430dc9.gif\" />",
-          "<img src=\"images/e_0535_6350485b4fca.gif\" />"
+          "<img src=\"images/e_0319_e47b42d36de6.gif\" />",
+          "<img src=\"images/e_0320_68b78884f5ce.gif\" />",
+          "<img src=\"images/e_0321_05a27c430dc9.gif\" />",
+          "<img src=\"images/e_0322_6350485b4fca.gif\" />"
         ],
         "a": 2,
         "ex": "그림의 순방향 경로는 <tex>R \\to G_1 \\to G_2 \\to G_3 \\to C</tex> 하나이고 마지막 가지의 이득이 1이므로 경로이득은 <tex>G_1G_2G_3</tex>이다.<br>루프는 출력 마디에서 <tex>G_1</tex> 뒤 마디로 돌아가는 이득 <tex>-1</tex>의 가지가 만드는 <tex>-G_2G_3</tex>와, <tex>G_2</tex> 뒤 마디에서 <tex>-G_4</tex>로 되돌아가는 <tex>-G_1G_2G_4</tex> 두 개이며 마디를 공유하므로 서로 닿아 있다.<br>따라서 <tex>\\Delta=1+G_2G_3+G_1G_2G_4</tex>, <tex>\\Delta_1=1</tex>이고 <tex>T(s)=\\frac{G_1G_2G_3}{1+G_1G_2G_4+G_2G_3}</tex>이다."
@@ -7382,12 +7382,12 @@
       },
       {
         "n": 11,
-        "q": "그림과 같이 내부 도체구 A에 ＋Q(C), 외부 도체구 B에 –Q(C)를 부여한 동심 도체구 사이의 정전용량 C(F)는?<br/><img src=\"images/e_0537_a273d70e5b0b.gif\" />",
+        "q": "그림과 같이 내부 도체구 A에 ＋Q(C), 외부 도체구 B에 –Q(C)를 부여한 동심 도체구 사이의 정전용량 C(F)는?<br/><img src=\"images/e_0324_a273d70e5b0b.gif\" />",
         "o": [
           "4πε<sub>0</sub>",
-          "<img src=\"images/e_0538_8a6ebd2835c0.gif\" />",
-          "<img src=\"images/e_0539_4de503941ade.gif\" />",
-          "<img src=\"images/e_0540_42cda0cf3d04.gif\" />"
+          "<img src=\"images/e_0325_8a6ebd2835c0.gif\" />",
+          "<img src=\"images/e_0326_4de503941ade.gif\" />",
+          "<img src=\"images/e_0327_42cda0cf3d04.gif\" />"
         ],
         "a": 2,
         "ex": "그림에서 안쪽 도체구 A의 반지름은 a, 바깥 도체구 B의 안쪽 반지름은 b이며 그 사이 공간의 유전율은 <tex>\\varepsilon_0</tex> 이다.<br>가우스 법칙으로 두 구 사이 영역의 전계가 <tex>E=\\frac{Q}{4\\pi\\varepsilon_0 r^2}</tex> 이므로 전위차는 <tex>V=\\int_a^b E\\,dr=\\frac{Q}{4\\pi\\varepsilon_0}\\left(\\frac{1}{a}-\\frac{1}{b}\\right)</tex> 이다.<br>따라서 정전용량은 <tex>C=\\frac{Q}{V}=\\frac{4\\pi\\varepsilon_0}{\\frac{1}{a}-\\frac{1}{b}}=\\frac{4\\pi\\varepsilon_0 ab}{b-a}</tex> 이다."
@@ -7442,7 +7442,7 @@
       },
       {
         "n": 16,
-        "q": "자속밀도 B(Wb/m<sup>2</sup>)의 평등 자계 내에서 길이 ℓ(m) 인 도체 ab가 속도 v(m/s)로 그림과 같이 도선을 따라서 자계와 수직으로 이동할 때, 도체 ab에 의해 유기된 기전력의 크기 e(V)와 폐회로 abcd 내 저항 R에 흐르는 전류의 방향은? (단, 폐회로 abcd 내 도선 및 도체의 저항은 무시한다.)<br/><img src=\"images/e_0541_caf3afee229f.gif\" />",
+        "q": "자속밀도 B(Wb/m<sup>2</sup>)의 평등 자계 내에서 길이 ℓ(m) 인 도체 ab가 속도 v(m/s)로 그림과 같이 도선을 따라서 자계와 수직으로 이동할 때, 도체 ab에 의해 유기된 기전력의 크기 e(V)와 폐회로 abcd 내 저항 R에 흐르는 전류의 방향은? (단, 폐회로 abcd 내 도선 및 도체의 저항은 무시한다.)<br/><img src=\"images/e_0328_caf3afee229f.gif\" />",
         "o": [
           "e＝Blv, 전류방향 : c→d",
           "e＝Blv, 전류방향 : d→c",
@@ -7478,7 +7478,7 @@
       },
       {
         "n": 19,
-        "q": "그림에서 N＝1000회, l＝100㎝, S＝10cm<sup>2</sup>인 환상 철심의 자기 회로에 전류 I＝10(A)를 흘렸을 때 축적되는 자계 에너지는 몇 J인가? (단, 비투자율 μ<sub>r</sub>＝100이다.)<br/><img src=\"images/e_0542_25129ab9a18b.gif\" />",
+        "q": "그림에서 N＝1000회, l＝100㎝, S＝10cm<sup>2</sup>인 환상 철심의 자기 회로에 전류 I＝10(A)를 흘렸을 때 축적되는 자계 에너지는 몇 J인가? (단, 비투자율 μ<sub>r</sub>＝100이다.)<br/><img src=\"images/e_0329_25129ab9a18b.gif\" />",
         "o": [
           "2π×10<sup>-3</sup>",
           "2π×10<sup>-2</sup>",
@@ -8006,12 +8006,12 @@
       },
       {
         "n": 63,
-        "q": "그림과 같은 논리회로의 출력 Y는?<br/><img src=\"images/e_0543_626796e14a97.gif\" />",
+        "q": "그림과 같은 논리회로의 출력 Y는?<br/><img src=\"images/e_0330_626796e14a97.gif\" />",
         "o": [
-          "<img src=\"images/e_0544_39344e1fb6ee.gif\" />",
-          "<img src=\"images/e_0545_be86bba46b76.gif\" />",
-          "<img src=\"images/e_0546_dbdac9022629.gif\" />",
-          "<img src=\"images/e_0547_3da142df6dab.gif\" />"
+          "<img src=\"images/e_0331_39344e1fb6ee.gif\" />",
+          "<img src=\"images/e_0332_be86bba46b76.gif\" />",
+          "<img src=\"images/e_0333_dbdac9022629.gif\" />",
+          "<img src=\"images/e_0334_3da142df6dab.gif\" />"
         ],
         "a": 1,
         "ex": "그림의 게이트를 입력 쪽부터 따라가면 A와 B의 AND 출력과 C가 NAND에 들어가 <tex>\\overline{ABC}</tex> 가 되고, D와 E는 별도의 NAND를 거쳐 <tex>\\overline{DE}</tex> 가 된다.<br>이 두 신호가 OR로 합쳐지므로 <tex>\\overline{ABC}+\\overline{DE}=\\overline{ABCDE}</tex> 이다.<br>이 출력과 F가 마지막 NAND로 들어가므로 <tex>Y=\\overline{\\overline{ABCDE}\\cdot F}=ABCDE+\\overline{F}</tex> 이다."
@@ -8030,7 +8030,7 @@
       },
       {
         "n": 65,
-        "q": "그림과 같은 제어시스템의 전달함수 <img src=\"images/e_0549_5aef0975644a.gif\" />는?<br/><img src=\"images/e_0548_6597287bacaf.gif\" />",
+        "q": "그림과 같은 제어시스템의 전달함수 <img src=\"images/e_0336_5aef0975644a.gif\" />는?<br/><img src=\"images/e_0335_6597287bacaf.gif\" />",
         "o": [
           "1/15",
           "2/15",
@@ -8044,22 +8044,22 @@
         "n": 66,
         "q": "다음과 같은 미분방정식으로 표현되는 제어시스템의 시스템 행렬 A는?<br/><tex>\\dfrac{d^{2}c(t)}{dt^{2}}+5\\dfrac{dc(t)}{dt}+3c(t)=r(t)</tex>",
         "o": [
-          "<img src=\"images/e_0550_ae5264015108.gif\" />",
-          "<img src=\"images/e_0551_c38cae2ae6f7.gif\" />",
-          "<img src=\"images/e_0552_4a313fd7a357.gif\" />",
-          "<img src=\"images/e_0553_77475a54bb5e.gif\" />"
+          "<img src=\"images/e_0337_ae5264015108.gif\" />",
+          "<img src=\"images/e_0338_c38cae2ae6f7.gif\" />",
+          "<img src=\"images/e_0339_4a313fd7a357.gif\" />",
+          "<img src=\"images/e_0340_77475a54bb5e.gif\" />"
         ],
         "a": 3,
         "ex": "그림의 미분방정식은 <tex>\\frac{d^2c(t)}{dt^2}+5\\frac{dc(t)}{dt}+3c(t)=r(t)</tex> 이다.<br>상태변수를 <tex>x_1=c(t)</tex>, <tex>x_2=\\frac{dc(t)}{dt}</tex> 로 두면 <tex>\\dot{x}_1=x_2</tex>, <tex>\\dot{x}_2=-3x_1-5x_2+r(t)</tex> 가 된다.<br>이를 <tex>\\dot{x}=Ax+Br</tex> 형태로 정리하면 시스템 행렬은 <tex>A=\\begin{bmatrix}0 & 1 \\\\ -3 & -5\\end{bmatrix}</tex> 이다."
       },
       {
         "n": 67,
-        "q": "그림의 신호흐름선도에서 전달함수 <img src=\"images/e_0559_0f176e6acc28.gif\" />는?<br/><img src=\"images/e_0554_f237422b2d1a.gif\" />",
+        "q": "그림의 신호흐름선도에서 전달함수 <img src=\"images/e_0346_0f176e6acc28.gif\" />는?<br/><img src=\"images/e_0341_f237422b2d1a.gif\" />",
         "o": [
-          "<img src=\"images/e_0555_d38518e3bea2.gif\" />",
-          "<img src=\"images/e_0556_22ad3150e12a.gif\" />",
-          "<img src=\"images/e_0557_9134f29ec344.gif\" />",
-          "<img src=\"images/e_0558_97ee63cf482e.gif\" />"
+          "<img src=\"images/e_0342_d38518e3bea2.gif\" />",
+          "<img src=\"images/e_0343_22ad3150e12a.gif\" />",
+          "<img src=\"images/e_0344_9134f29ec344.gif\" />",
+          "<img src=\"images/e_0345_97ee63cf482e.gif\" />"
         ],
         "a": 2,
         "ex": "그림에서 전향경로는 하나뿐이고 그 이득은 <tex>1 \\times a \\times a \\times a \\times 1 = a^3</tex> 이다.<br>b 가지는 모두 오른쪽 마디에서 왼쪽 마디로 되돌아가는 방향이므로, 이웃한 두 마디마다 이득이 <tex>ab</tex> 인 루프가 3개 만들어진다.<br>이 중 첫째 루프와 셋째 루프는 공통 마디가 없어 서로 접촉하지 않으므로 <tex>\\Delta = 1 - 3ab + (ab)^2</tex> 가 된다.<br>따라서 <tex>\\dfrac{C(s)}{R(s)} = \\dfrac{a^3}{1 - 3ab + a^2 b^2}</tex> 이다."
@@ -8150,7 +8150,7 @@
       },
       {
         "n": 75,
-        "q": "회로에서 0.5Ω 양단 전압(V)은 약 몇 V인가?<br/><img src=\"images/e_0560_2f07dd9cbde2.gif\" />",
+        "q": "회로에서 0.5Ω 양단 전압(V)은 약 몇 V인가?<br/><img src=\"images/e_0347_2f07dd9cbde2.gif\" />",
         "o": [
           "0.6",
           "0.93",
@@ -8162,7 +8162,7 @@
       },
       {
         "n": 76,
-        "q": "그림은 회로에서 영상임피던스 Z<sub>01</sub>이 6Ω일 때, 저항 R의 값은 몇 Ω인가?<br/><img src=\"images/e_0561_575f6610a396.gif\" />",
+        "q": "그림은 회로에서 영상임피던스 Z<sub>01</sub>이 6Ω일 때, 저항 R의 값은 몇 Ω인가?<br/><img src=\"images/e_0348_575f6610a396.gif\" />",
         "o": [
           "2",
           "4",
@@ -8186,12 +8186,12 @@
       },
       {
         "n": 78,
-        "q": "그림과 같이 결선된 회로의 단자 (a, b, c)에 선간전압 V(V)인 평형 3상 전압을 인가할 때 상전류 I(A)의 크기는?<br/><img src=\"images/e_0562_b8669c6e353c.gif\" />",
+        "q": "그림과 같이 결선된 회로의 단자 (a, b, c)에 선간전압 V(V)인 평형 3상 전압을 인가할 때 상전류 I(A)의 크기는?<br/><img src=\"images/e_0349_b8669c6e353c.gif\" />",
         "o": [
-          "<img src=\"images/e_0563_b2586c932986.gif\" />",
-          "<img src=\"images/e_0564_a712dee120e5.gif\" />",
-          "<img src=\"images/e_0565_d7d3a5708705.gif\" />",
-          "<img src=\"images/e_0566_7a3335c58cd2.gif\" />"
+          "<img src=\"images/e_0350_b2586c932986.gif\" />",
+          "<img src=\"images/e_0351_a712dee120e5.gif\" />",
+          "<img src=\"images/e_0352_d7d3a5708705.gif\" />",
+          "<img src=\"images/e_0353_7a3335c58cd2.gif\" />"
         ],
         "a": 1,
         "ex": "그림은 a, b, c 각 선에 <tex>R</tex> 이 하나씩 직렬로 붙고, 그 안쪽에서 <tex>R</tex> 세 개가 삼각결선된 회로다.<br>삼각결선을 Y로 바꾸면 한 변이 <tex>\\dfrac{R}{3}</tex> 이 되어 한 상의 합성저항은 <tex>R + \\dfrac{R}{3} = \\dfrac{4R}{3}</tex> 이고, 상전압이 <tex>\\dfrac{V}{\\sqrt{3}}</tex> 이므로 선전류는 <tex>I_l = \\dfrac{V / \\sqrt{3}}{4R/3} = \\dfrac{\\sqrt{3}\\,V}{4R}</tex> 이다.<br>I 는 삼각결선 안쪽 변을 흐르는 전류이므로 선전류의 <tex>\\dfrac{1}{\\sqrt{3}}</tex> 배가 되어 <tex>I = \\dfrac{V}{4R}</tex> 이다."
@@ -8483,7 +8483,7 @@
       },
       {
         "n": 2,
-        "q": "그림과 같은 직사각형의 평면 코일이 <tex>B=\\dfrac{0.05}{\\sqrt{2}}(a_x+a_y)\\mathrm{Wb}/m^2</tex> 인 자계에 위치하고 있다. 이 코일에 흐르는 전류가 5A일 때 z축에 있는 코일에서의 토크는 약 몇 N·m 인가?<br/><img src=\"images/e_0568_6b863e75f531.gif\" />",
+        "q": "그림과 같은 직사각형의 평면 코일이 <tex>B=\\dfrac{0.05}{\\sqrt{2}}(a_x+a_y)\\mathrm{Wb}/m^2</tex> 인 자계에 위치하고 있다. 이 코일에 흐르는 전류가 5A일 때 z축에 있는 코일에서의 토크는 약 몇 N·m 인가?<br/><img src=\"images/e_0355_6b863e75f531.gif\" />",
         "o": [
           "2.66×10<sup>-4</sup>a<sub>x</sub>",
           "5.66×10<sup>-4</sup>a<sub>x</sub>",
@@ -8591,7 +8591,7 @@
       },
       {
         "n": 11,
-        "q": "대지의 고유저항이 ρ(Ω·m)일 때 반지름이 a(m)인 그림과 같은 반구 접지극의 접지저항(Ω)은?<br/><img src=\"images/e_0567_d87cadb20de9.gif\" />",
+        "q": "대지의 고유저항이 ρ(Ω·m)일 때 반지름이 a(m)인 그림과 같은 반구 접지극의 접지저항(Ω)은?<br/><img src=\"images/e_0354_d87cadb20de9.gif\" />",
         "o": [
           "ρ/4πa",
           "ρ/2πa",
@@ -8759,7 +8759,7 @@
       },
       {
         "n": 25,
-        "q": "그림과 같은 이상 변압기에서 2차 측에 5Ω의 저항부하를 연결하였을 때 1차 측에 흐르는 전류(I)는 약 몇 A 인가?<br/><img src=\"images/e_0569_28384ba250a8.gif\" />",
+        "q": "그림과 같은 이상 변압기에서 2차 측에 5Ω의 저항부하를 연결하였을 때 1차 측에 흐르는 전류(I)는 약 몇 A 인가?<br/><img src=\"images/e_0356_28384ba250a8.gif\" />",
         "o": [
           "0.6",
           "1.8",
@@ -9143,12 +9143,12 @@
       },
       {
         "n": 57,
-        "q": "동작모드가 그림과 같이 나타나는 혼합브리지는?<br/><img src=\"images/e_0570_9d9d261975bf.gif\" />",
+        "q": "동작모드가 그림과 같이 나타나는 혼합브리지는?<br/><img src=\"images/e_0357_9d9d261975bf.gif\" />",
         "o": [
-          "<img src=\"images/e_0571_d56630b855ea.gif\" />",
-          "<img src=\"images/e_0572_1eafdb315608.gif\" />",
-          "<img src=\"images/e_0573_c8ebc8b63419.gif\" />",
-          "<img src=\"images/e_0574_dedf5550dd9b.gif\" />"
+          "<img src=\"images/e_0358_d56630b855ea.gif\" />",
+          "<img src=\"images/e_0359_1eafdb315608.gif\" />",
+          "<img src=\"images/e_0360_c8ebc8b63419.gif\" />",
+          "<img src=\"images/e_0361_dedf5550dd9b.gif\" />"
         ],
         "a": 1,
         "ex": "동작모드 그림을 보면 사이리스터 <tex>S_1</tex>, <tex>S_2</tex>는 출력 파형이 솟아오르는 점화 시점마다 교대하면서 각각 반주기씩 도통하고, 다이오드 <tex>D_1</tex>, <tex>D_2</tex>는 출력 파형이 0으로 떨어지는 전원 전압의 영교차 시점마다 교대하면서 각각 반주기씩 도통한다.<br>두 사이리스터끼리 서로 전류를 넘겨주고 두 다이오드끼리 서로 전류를 넘겨주는 동작이므로, 사이리스터 두 개가 직류 출력의 한쪽 단자에 공통으로 묶이고 다이오드 두 개가 반대쪽 단자에 공통으로 묶인 결선이어야 한다.<br>제시된 브리지 중 이 조건을 만족하는 것은 <tex>D_1</tex>, <tex>D_2</tex>가 한쪽 직류 단자에, <tex>S_1</tex>, <tex>S_2</tex>가 반대쪽 직류 단자에 모여 있는 회로이며, 나머지는 각 직류 단자마다 사이리스터와 다이오드가 하나씩 섞여 있어 이런 도통 패턴이 나오지 않는다.<br>이 결선에서는 영교차부터 다음 점화까지 <tex>S_1</tex>과 <tex>D_2</tex>가 동시에 도통해 부하 전류가 환류하므로, 그 구간에서 출력 전압이 0이 되어 파형에 빈 구간이 생긴다."
@@ -9191,12 +9191,12 @@
       },
       {
         "n": 61,
-        "q": "그림과 같이 피드백제어 시스템에서 입력이 단위계단함수일 때 정상상태 오차상수인 위치상수(K<sub>p</sub>)는?<br/><img src=\"images/e_0575_d9d81621a9c5.gif\" />",
+        "q": "그림과 같이 피드백제어 시스템에서 입력이 단위계단함수일 때 정상상태 오차상수인 위치상수(K<sub>p</sub>)는?<br/><img src=\"images/e_0362_d9d81621a9c5.gif\" />",
         "o": [
-          "<img src=\"images/e_0576_bca765f47e75.gif\" />",
-          "<img src=\"images/e_0577_cb2faf533c7f.gif\" />",
-          "<img src=\"images/e_0578_43e8e991052e.gif\" />",
-          "<img src=\"images/e_0579_3aba555e5cc5.gif\" />"
+          "<img src=\"images/e_0363_bca765f47e75.gif\" />",
+          "<img src=\"images/e_0364_cb2faf533c7f.gif\" />",
+          "<img src=\"images/e_0365_43e8e991052e.gif\" />",
+          "<img src=\"images/e_0366_3aba555e5cc5.gif\" />"
         ],
         "a": 1,
         "ex": "그림의 블록선도는 입력에서 궤환 신호를 빼서 <tex>E(s)</tex>를 만들고 전향경로에 <tex>G(s)</tex>, 궤환경로에 <tex>H(s)</tex>가 놓인 구조이므로 개루프 전달함수는 <tex>G(s)H(s)</tex>이고 <tex>E(s)=\\frac{R(s)}{1+G(s)H(s)}</tex>이다.<br>단위계단 입력 <tex>R(s)=\\frac{1}{s}</tex>를 넣고 최종값 정리를 쓰면 <tex>e_{ss}=\\lim_{s \\to 0}sE(s)=\\frac{1}{1+\\lim_{s \\to 0}G(s)H(s)}</tex>가 된다.<br>이 식의 분모에 나타나는 <tex>\\lim_{s \\to 0}G(s)H(s)</tex>가 곧 위치 편차상수이므로 <tex>K_p=\\lim_{s \\to 0}G(s)H(s)</tex>이다."
@@ -9227,12 +9227,12 @@
       },
       {
         "n": 64,
-        "q": "다음과 같은 신호흐름선도에서 C(s)/R(s)의 값은?<br/><img src=\"images/e_0580_3c3aa44013be.gif\" />",
+        "q": "다음과 같은 신호흐름선도에서 C(s)/R(s)의 값은?<br/><img src=\"images/e_0367_3c3aa44013be.gif\" />",
         "o": [
-          "<img src=\"images/e_0581_d0d9b168f947.gif\" />",
-          "<img src=\"images/e_0582_05ced047f3ca.gif\" />",
-          "<img src=\"images/e_0583_0b446542211f.gif\" />",
-          "<img src=\"images/e_0584_2f5096b06842.gif\" />"
+          "<img src=\"images/e_0368_d0d9b168f947.gif\" />",
+          "<img src=\"images/e_0369_05ced047f3ca.gif\" />",
+          "<img src=\"images/e_0370_0b446542211f.gif\" />",
+          "<img src=\"images/e_0371_2f5096b06842.gif\" />"
         ],
         "a": 3,
         "ex": "신호흐름선도에서 입력에서 출력까지 가는 전향경로는 하나뿐이고 이득은 <tex>P_1=1\\times2\\times3\\times1=6</tex>이다.<br>궤환루프는 이득 3인 가지와 되돌아오는 이득 4인 가지가 만드는 <tex>L_1=3\\times4=12</tex>, 그리고 이득 2와 3인 가지를 지나 되돌아오는 이득 5인 가지가 만드는 <tex>L_2=2\\times3\\times5=30</tex> 두 개이며, 두 루프는 마디를 공유하므로 서로 접촉한다.<br>따라서 <tex>\\Delta=1-(L_1+L_2)=1-(12+30)=-41</tex>이고 전향경로가 두 루프에 모두 접촉하므로 <tex>\\Delta_1=1</tex>이다.<br>그러므로 <tex>\\frac{C(s)}{R(s)}=\\frac{P_1\\Delta_1}{\\Delta}=\\frac{6}{-41}=-\\frac{6}{41}</tex>이다."
@@ -9275,12 +9275,12 @@
       },
       {
         "n": 68,
-        "q": "다음 회로에서 입력 전압 v<sub>1</sub>(t)에 대한 출력 전압 v<sub>2</sub>(t)의 전달함수 G(s)는?<br/><img src=\"images/e_0585_7303b3219294.gif\" />",
+        "q": "다음 회로에서 입력 전압 v<sub>1</sub>(t)에 대한 출력 전압 v<sub>2</sub>(t)의 전달함수 G(s)는?<br/><img src=\"images/e_0372_7303b3219294.gif\" />",
         "o": [
-          "<img src=\"images/e_0586_1a9897afbdc3.gif\" />",
-          "<img src=\"images/e_0587_e067e36c6552.gif\" />",
-          "<img src=\"images/e_0588_c329920ece87.gif\" />",
-          "<img src=\"images/e_0589_2cb86ac1b6e1.gif\" />"
+          "<img src=\"images/e_0373_1a9897afbdc3.gif\" />",
+          "<img src=\"images/e_0374_e067e36c6552.gif\" />",
+          "<img src=\"images/e_0375_c329920ece87.gif\" />",
+          "<img src=\"images/e_0376_2cb86ac1b6e1.gif\" />"
         ],
         "a": 1,
         "ex": "그림의 회로는 입력 단자에서 <tex>L</tex>과 <tex>C</tex>가 직렬로 이어지고 그 끝에 <tex>R</tex>이 세로로 연결되어 출력 단자와 병렬을 이루므로, 하나의 전류 <tex>i(t)</tex>가 흐르는 직렬 회로이고 <tex>v_2(t)</tex>는 <tex>R</tex> 양단 전압이다.<br>따라서 분압 관계로 <tex>G(s)=\\frac{V_2(s)}{V_1(s)}=\\frac{R}{sL+\\frac{1}{sC}+R}</tex>이다.<br>분자와 분모에 <tex>sC</tex>를 곱해 정리하면 <tex>G(s)=\\frac{RCs}{LCs^{2}+RCs+1}</tex>이 된다."
@@ -9311,7 +9311,7 @@
       },
       {
         "n": 71,
-        "q": "선간 전압이 V<sub>ab</sub>(V)인 3상 평형 전원에 대칭 부하 R(Ω)이 그림과 같이 접속되어 있을 때, a, b 두 상간에 접속된 전력계의 지시 값이 W(W)라면 C상 전류의 크기(A)는?<br/><img src=\"images/e_0590_dbef59a075c8.gif\" />",
+        "q": "선간 전압이 V<sub>ab</sub>(V)인 3상 평형 전원에 대칭 부하 R(Ω)이 그림과 같이 접속되어 있을 때, a, b 두 상간에 접속된 전력계의 지시 값이 W(W)라면 C상 전류의 크기(A)는?<br/><img src=\"images/e_0377_dbef59a075c8.gif\" />",
         "o": [
           "<tex>\\dfrac{W}{3V_{ab}}</tex>",
           "<tex>\\dfrac{2W}{3V_{ab}}</tex>",
@@ -9335,7 +9335,7 @@
       },
       {
         "n": 73,
-        "q": "회로에서 20Ω의 저항이 소비하는 전력은 몇 W 인가?<br/><img src=\"images/e_0591_10247f3e0b6f.gif\" />",
+        "q": "회로에서 20Ω의 저항이 소비하는 전력은 몇 W 인가?<br/><img src=\"images/e_0378_10247f3e0b6f.gif\" />",
         "o": [
           "14",
           "27",
@@ -9371,12 +9371,12 @@
       },
       {
         "n": 76,
-        "q": "그림과 같은 T형 4단자 회로망에서 4단자 정수 A와 C는? (단, Z<sub>1</sub>=1/Y<sub>1</sub>, Z<sub>2</sub>=1/Y<sub>2</sub>, Z<sub>3</sub>=1/Y<sub>3</sub>)<br/><img src=\"images/e_0592_ba63a9a248ad.gif\" />",
+        "q": "그림과 같은 T형 4단자 회로망에서 4단자 정수 A와 C는? (단, Z<sub>1</sub>=1/Y<sub>1</sub>, Z<sub>2</sub>=1/Y<sub>2</sub>, Z<sub>3</sub>=1/Y<sub>3</sub>)<br/><img src=\"images/e_0379_ba63a9a248ad.gif\" />",
         "o": [
-          "<img src=\"images/e_0593_711edf51f25f.gif\" />",
-          "<img src=\"images/e_0594_0c313f32a473.gif\" />",
-          "<img src=\"images/e_0595_ebcdf2ea7332.gif\" />",
-          "<img src=\"images/e_0596_b51cff5f4c0a.gif\" />"
+          "<img src=\"images/e_0380_711edf51f25f.gif\" />",
+          "<img src=\"images/e_0381_0c313f32a473.gif\" />",
+          "<img src=\"images/e_0382_ebcdf2ea7332.gif\" />",
+          "<img src=\"images/e_0383_b51cff5f4c0a.gif\" />"
         ],
         "a": 3,
         "ex": "그림의 회로망은 입력 쪽 직렬 <tex>Z_1</tex>, 가운데 분로 <tex>Z_3</tex>, 출력 쪽 직렬 <tex>Z_2</tex> 로 이루어진 T형이다.<br>출력을 개방하면 <tex>I_2=0</tex> 이라 <tex>Z_2</tex> 에는 전류가 흐르지 않으므로 <tex>V_2</tex> 는 <tex>Z_3</tex> 양단 전압과 같고, <tex>V_1=(Z_1+Z_3)I_1</tex>, <tex>V_2=Z_3I_1</tex> 이 된다.<br>그러므로 <tex>A=\\frac{V_1}{V_2}=1+\\frac{Z_1}{Z_3}=1+\\frac{Y_3}{Y_1}</tex>, <tex>C=\\frac{I_1}{V_2}=\\frac{1}{Z_3}=Y_3</tex> 이다."
@@ -9419,7 +9419,7 @@
       },
       {
         "n": 80,
-        "q": "t=0에서 스위치(S)를 닫았을 때 t=0<sup>+</sup> 에서의 i(t)는 몇 A 인가? (단, 커패시터에 초기 전하는 없다.)<br/><img src=\"images/e_0597_37f160b02b04.gif\" />",
+        "q": "t=0에서 스위치(S)를 닫았을 때 t=0<sup>+</sup> 에서의 i(t)는 몇 A 인가? (단, 커패시터에 초기 전하는 없다.)<br/><img src=\"images/e_0384_37f160b02b04.gif\" />",
         "o": [
           "0.1",
           "0.2",
@@ -10364,7 +10364,7 @@
       },
       {
         "n": 58,
-        "q": "210/105 V의 변압기를 그림과 같이 결선하고 고압측에 200 V의 전압을 가하면 전압계의 지시는 몇 V 인가? (단, 변압기는 가극성이다.)<br/><img src=\"images/e_0598_5e671c8a73d0.gif\" />",
+        "q": "210/105 V의 변압기를 그림과 같이 결선하고 고압측에 200 V의 전압을 가하면 전압계의 지시는 몇 V 인가? (단, 변압기는 가극성이다.)<br/><img src=\"images/e_0385_5e671c8a73d0.gif\" />",
         "o": [
           "100",
           "200",
@@ -10414,10 +10414,10 @@
         "n": 62,
         "q": "시스템행렬 A가 다음과 같을 때 상태천이행렬을 구하면?<br/><tex>A=\\begin{bmatrix}0&1\\\\-2&-3\\end{bmatrix}</tex>",
         "o": [
-          "<img src=\"images/e_0599_c4181e8b4c29.gif\" />",
-          "<img src=\"images/e_0600_3e47bf49368f.gif\" />",
-          "<img src=\"images/e_0601_2d814c8e3657.gif\" />",
-          "<img src=\"images/e_0602_d774f1049b27.gif\" />"
+          "<img src=\"images/e_0386_c4181e8b4c29.gif\" />",
+          "<img src=\"images/e_0387_3e47bf49368f.gif\" />",
+          "<img src=\"images/e_0388_2d814c8e3657.gif\" />",
+          "<img src=\"images/e_0389_d774f1049b27.gif\" />"
         ],
         "a": 4,
         "ex": "주어진 행렬에 대해 <tex>sI-A=\\begin{bmatrix} s & -1 \\\\ 2 & s+3 \\end{bmatrix}</tex>이고, <tex>\\det(sI-A)=s^2+3s+2=(s+1)(s+2)</tex>이다.<br>따라서 <tex>(sI-A)^{-1}=\\frac{1}{(s+1)(s+2)}\\begin{bmatrix} s+3 & 1 \\\\ -2 & s \\end{bmatrix}</tex>이다.<br>각 성분을 부분분수로 나누어 역라플라스변환하면 <tex>\\frac{s+3}{(s+1)(s+2)}</tex>는 <tex>2e^{-t}-e^{-2t}</tex>, <tex>\\frac{1}{(s+1)(s+2)}</tex>는 <tex>e^{-t}-e^{-2t}</tex>, <tex>\\frac{-2}{(s+1)(s+2)}</tex>는 <tex>-2e^{-t}+2e^{-2t}</tex>, <tex>\\frac{s}{(s+1)(s+2)}</tex>는 <tex>-e^{-t}+2e^{-2t}</tex>가 된다.<br>그러므로 상태천이행렬은 <tex>\\begin{bmatrix} 2e^{-t}-e^{-2t} & e^{-t}-e^{-2t} \\\\ -2e^{-t}+2e^{-2t} & -e^{-t}+2e^{-2t} \\end{bmatrix}</tex>이다."
@@ -10448,7 +10448,7 @@
       },
       {
         "n": 65,
-        "q": "그림과 같은 블록선도의 제어시스템에서 속도 편차 상수 K<sub>v</sub>는 얼마인가?<br/><img src=\"images/e_0603_fd2b3ccc8bf8.gif\" />",
+        "q": "그림과 같은 블록선도의 제어시스템에서 속도 편차 상수 K<sub>v</sub>는 얼마인가?<br/><img src=\"images/e_0390_fd2b3ccc8bf8.gif\" />",
         "o": [
           "0",
           "0.5",
@@ -10460,12 +10460,12 @@
       },
       {
         "n": 66,
-        "q": "그림의 신호 흐름 선도에서 C(s)/R(s)는?<br/><img src=\"images/e_0604_4087249bd428.gif\" />",
+        "q": "그림의 신호 흐름 선도에서 C(s)/R(s)는?<br/><img src=\"images/e_0391_4087249bd428.gif\" />",
         "o": [
-          "<img src=\"images/e_0605_0dc5e7b059bf.gif\" />",
-          "<img src=\"images/e_0606_040f06b807e5.gif\" />",
-          "<img src=\"images/e_0607_26d7af33bcb5.gif\" />",
-          "<img src=\"images/e_0608_a157a95e3c05.gif\" />"
+          "<img src=\"images/e_0392_0dc5e7b059bf.gif\" />",
+          "<img src=\"images/e_0393_040f06b807e5.gif\" />",
+          "<img src=\"images/e_0394_26d7af33bcb5.gif\" />",
+          "<img src=\"images/e_0395_a157a95e3c05.gif\" />"
         ],
         "a": 2,
         "ex": "전향경로는 <tex>R(s)</tex>에서 <tex>C(s)</tex>까지 하나뿐이고 이득은 <tex>1\\times3\\times4\\times1=12</tex>이다.<br>되돌아가는 가지는 이득 5인 것과 6인 것 두 개이므로 루프 이득은 <tex>L_1=3\\times5=15</tex>, <tex>L_2=4\\times6=24</tex>이다.<br>두 루프는 가운데 마디를 함께 지나므로 서로 접촉하고, <tex>\\Delta=1-(L_1+L_2)=1-39=-38</tex>, <tex>\\Delta_1=1</tex>이 된다.<br>따라서 <tex>\\frac{C(s)}{R(s)}=\\frac{12\\times1}{-38}=-\\frac{6}{19}</tex>이다."
@@ -10474,8 +10474,8 @@
         "n": 67,
         "q": "다음 논리식을 간단히 한 것은?<br/><tex>Y=\\overline{A}BC\\overline{D}+\\overline{A}BCD+\\overline{A}\\,\\overline{B}C\\overline{D}+\\overline{A}\\,\\overline{B}CD</tex>",
         "o": [
-          "<img src=\"images/e_0609_ad03d061993a.gif\" />",
-          "<img src=\"images/e_0610_cf858c7f7d4d.gif\" />",
+          "<img src=\"images/e_0396_ad03d061993a.gif\" />",
+          "<img src=\"images/e_0397_cf858c7f7d4d.gif\" />",
           "Y=AB",
           "Y=BC"
         ],
@@ -10532,7 +10532,7 @@
       },
       {
         "n": 72,
-        "q": "대칭 3상 전압이 공급되는 3상 유도전동기에서 각 계기의 지시는 다음과 같다. 유도전동기의 역률은 약 얼마인가?<br/><img src=\"images/e_0611_174f1ad76220.gif\" />",
+        "q": "대칭 3상 전압이 공급되는 3상 유도전동기에서 각 계기의 지시는 다음과 같다. 유도전동기의 역률은 약 얼마인가?<br/><img src=\"images/e_0398_174f1ad76220.gif\" />",
         "o": [
           "0.70",
           "0.75",
@@ -10556,7 +10556,7 @@
       },
       {
         "n": 74,
-        "q": "회로의 단자 a와 b사이에 나타나는 전압 V<sub>ab</sub>는 몇 V인가?<br/><img src=\"images/e_0612_ed6ba0511731.gif\" />",
+        "q": "회로의 단자 a와 b사이에 나타나는 전압 V<sub>ab</sub>는 몇 V인가?<br/><img src=\"images/e_0399_ed6ba0511731.gif\" />",
         "o": [
           "3",
           "9",
@@ -10592,12 +10592,12 @@
       },
       {
         "n": 77,
-        "q": "그림과 같은 회로의 구동점 임피던스 (Ω)는?<br/><img src=\"images/e_0613_c004eaae0825.gif\" />",
+        "q": "그림과 같은 회로의 구동점 임피던스 (Ω)는?<br/><img src=\"images/e_0400_c004eaae0825.gif\" />",
         "o": [
-          "<img src=\"images/e_0614_16be9d811bf0.gif\" />",
-          "<img src=\"images/e_0615_929826121d52.gif\" />",
-          "<img src=\"images/e_0616_5c84ce9e804c.gif\" />",
-          "<img src=\"images/e_0617_2edd12d24278.gif\" />"
+          "<img src=\"images/e_0401_16be9d811bf0.gif\" />",
+          "<img src=\"images/e_0402_929826121d52.gif\" />",
+          "<img src=\"images/e_0403_5c84ce9e804c.gif\" />",
+          "<img src=\"images/e_0404_2edd12d24278.gif\" />"
         ],
         "a": 1,
         "ex": "단자에서 보면 <tex>\\frac{1}{2}\\,F</tex> 커패시터가 바로 걸려 있고, 여기에 1 Ω과 2 H가 직렬로 이어진 가지가 병렬로 연결되어 있다.<br>각 가지의 임피던스는 <tex>Z_C=\\frac{1}{sC}=\\frac{2}{s}</tex>, <tex>Z_{RL}=1+2s</tex>이다.<br>병렬 합성하면 <tex>Z(s)=\\frac{\\frac{2}{s}(1+2s)}{\\frac{2}{s}+1+2s}=\\frac{2(2s+1)}{2s^2+s+2}</tex>이다."
@@ -10616,7 +10616,7 @@
       },
       {
         "n": 79,
-        "q": "그림의 교류 브리지 회로가 평형이 되는 조건은?<br/><img src=\"images/e_0618_e2ed3eab28f6.gif\" />",
+        "q": "그림의 교류 브리지 회로가 평형이 되는 조건은?<br/><img src=\"images/e_0405_e2ed3eab28f6.gif\" />",
         "o": [
           "<tex>L=\\dfrac{R_1R_2}{C}</tex>",
           "<tex>L=\\dfrac{C}{R_1R_2}</tex>",
@@ -10676,7 +10676,7 @@
       },
       {
         "n": 84,
-        "q": "그림은 전력선 반송통신용 결합장치의 보안장치이다. 여기에서 CC는 어떤 커패시터인가?<br/><img src=\"images/e_0619_6280533a8109.gif\" />",
+        "q": "그림은 전력선 반송통신용 결합장치의 보안장치이다. 여기에서 CC는 어떤 커패시터인가?<br/><img src=\"images/e_0406_6280533a8109.gif\" />",
         "o": [
           "결합 커패시터",
           "전력용 커패시터",
@@ -10889,7 +10889,7 @@
     "qs": [
       {
         "n": 1,
-        "q": "평등 전계 중에 유전체 구에 의한 전속 분포가 그림과 같이 되었을 때 ε<sub>1</sub>과 ε<sub>2</sub>의 크기 관계는?<br/><img src=\"images/e_0620_dba542ace6cd.gif\" />",
+        "q": "평등 전계 중에 유전체 구에 의한 전속 분포가 그림과 같이 되었을 때 ε<sub>1</sub>과 ε<sub>2</sub>의 크기 관계는?<br/><img src=\"images/e_0407_dba542ace6cd.gif\" />",
         "o": [
           "ε<sub>1</sub> ＞ ε<sub>2</sub>",
           "ε<sub>1</sub> ＜ ε<sub>2</sub>",
@@ -10949,7 +10949,7 @@
       },
       {
         "n": 6,
-        "q": "반지름이 a[m]인 원형 도선 2개의 루프가 z축 상에 그림과 같이 놓인 경우 I[A]의 전류가 흐를 때 원형전류 중심축상의 자계 H[A/m]는? (단, a<sub>z</sub>, a<sub>ø</sub>는 단위벡터이다.)<br/><img src=\"images/e_0623_01a4bf298e91.gif\" />",
+        "q": "반지름이 a[m]인 원형 도선 2개의 루프가 z축 상에 그림과 같이 놓인 경우 I[A]의 전류가 흐를 때 원형전류 중심축상의 자계 H[A/m]는? (단, a<sub>z</sub>, a<sub>ø</sub>는 단위벡터이다.)<br/><img src=\"images/e_0410_01a4bf298e91.gif\" />",
         "o": [
           "<tex>H=\\dfrac{a^2I}{(a^2+z^2)^{3/2}}a_\\phi</tex>",
           "<tex>H = \\dfrac{a^2I}{(a^2+z^2)^{3/2}}a_z</tex>",
@@ -10985,7 +10985,7 @@
       },
       {
         "n": 9,
-        "q": "그림과 같은 환상 솔레노이드 내의 철심 중심에서의 자계의 세기 H[AT/m]는? (단, 환상 철심의 평균 반지름은 r[m], 코일의 권수는 N회, 코일에 흐르는 전류는 I[A]이다.)<br/><img src=\"images/e_0656_78096ac5757d.gif\" />",
+        "q": "그림과 같은 환상 솔레노이드 내의 철심 중심에서의 자계의 세기 H[AT/m]는? (단, 환상 철심의 평균 반지름은 r[m], 코일의 권수는 N회, 코일에 흐르는 전류는 I[A]이다.)<br/><img src=\"images/e_0443_78096ac5757d.gif\" />",
         "o": [
           "<tex>\\dfrac{NI}{\\pi r}</tex>",
           "<tex>\\dfrac{NI}{2\\pi r}</tex>",
@@ -11021,7 +11021,7 @@
       },
       {
         "n": 12,
-        "q": "한 변의 길이가 l[m]인 정사각형 도체에 전류 I[A]가 흐르고 있을 때 중심점 P에서의 자계의 세기는 몇 [A/m]인가?<br/><img src=\"images/e_0621_83486cebec09.gif\" />",
+        "q": "한 변의 길이가 l[m]인 정사각형 도체에 전류 I[A]가 흐르고 있을 때 중심점 P에서의 자계의 세기는 몇 [A/m]인가?<br/><img src=\"images/e_0408_83486cebec09.gif\" />",
         "o": [
           "<tex>16\\pi lI</tex>",
           "<tex>4\\pi lI</tex>",
@@ -11129,7 +11129,7 @@
       },
       {
         "n": 21,
-        "q": "그림과 같은 유황곡선을 가진 수력지점에서 최대사용수량 0C로 1년간 계속 발전하는 데 필요한 저수지의 용량은?<br/><img src=\"images/e_0622_e2efd407b0da.gif\" />",
+        "q": "그림과 같은 유황곡선을 가진 수력지점에서 최대사용수량 0C로 1년간 계속 발전하는 데 필요한 저수지의 용량은?<br/><img src=\"images/e_0409_e2efd407b0da.gif\" />",
         "o": [
           "면적 0CPBA",
           "면적 0CDBA",
@@ -11633,12 +11633,12 @@
       },
       {
         "n": 63,
-        "q": "신호흐름선도에서 전달함수 <img src=\"images/e_0629_0ecbfcd41fd2.gif\" /> 는?<br/><img src=\"images/e_0624_54c438c9ace7.gif\" />",
+        "q": "신호흐름선도에서 전달함수 <img src=\"images/e_0416_0ecbfcd41fd2.gif\" /> 는?<br/><img src=\"images/e_0411_54c438c9ace7.gif\" />",
         "o": [
-          "<img src=\"images/e_0625_4e0293d4d873.gif\" />",
-          "<img src=\"images/e_0626_9c2e83c5da56.gif\" />",
-          "<img src=\"images/e_0627_a1db5498e61d.gif\" />",
-          "<img src=\"images/e_0628_7dd090d5bbe8.gif\" />"
+          "<img src=\"images/e_0412_4e0293d4d873.gif\" />",
+          "<img src=\"images/e_0413_9c2e83c5da56.gif\" />",
+          "<img src=\"images/e_0414_a1db5498e61d.gif\" />",
+          "<img src=\"images/e_0415_7dd090d5bbe8.gif\" />"
         ],
         "a": 4,
         "ex": "그림에서 <tex>R(s)</tex>부터 <tex>C(s)</tex>까지의 전향경로는 <tex>abcde</tex> 하나뿐이다.<br>되돌아오는 가지는 두 개로, <tex>-f</tex>는 <tex>c</tex>의 앞뒤 노드를 잇고 있어 루프이득이 <tex>-cf</tex>, <tex>-g</tex>는 <tex>b,\\ c,\\ d</tex>를 감싸고 있어 루프이득이 <tex>-bcdg</tex>이다.<br>두 루프는 <tex>c</tex> 양쪽 노드를 함께 지나므로 비접촉 루프가 없어 <tex>\\Delta = 1 - (-cf - bcdg) = 1 + cf + bcdg</tex>이고, 전향경로가 두 루프를 모두 지나므로 <tex>\\Delta_1 = 1</tex>이다.<br>따라서 <tex>\\dfrac{C(s)}{R(s)} = \\dfrac{abcde}{1 + cf + bcdg}</tex>이다."
@@ -11669,12 +11669,12 @@
       },
       {
         "n": 66,
-        "q": "블록선도와 같은 단위 피드백 제어시스템의 상태방정식은? (단, 상태변수는 x<sub>1</sub>(t) = c(t), <img src=\"images/e_0635_60da50a97f05.gif\" /> 로 한다.)<br/><img src=\"images/e_0630_78503bc474e7.gif\" />",
+        "q": "블록선도와 같은 단위 피드백 제어시스템의 상태방정식은? (단, 상태변수는 x<sub>1</sub>(t) = c(t), <img src=\"images/e_0422_60da50a97f05.gif\" /> 로 한다.)<br/><img src=\"images/e_0417_78503bc474e7.gif\" />",
         "o": [
-          "<img src=\"images/e_0631_300e0c4d6da7.gif\" />",
-          "<img src=\"images/e_0632_48e6a4cb43f7.gif\" />",
-          "<img src=\"images/e_0633_aeb60d93e4a4.gif\" />",
-          "<img src=\"images/e_0634_9bad7a7803be.gif\" />"
+          "<img src=\"images/e_0418_300e0c4d6da7.gif\" />",
+          "<img src=\"images/e_0419_48e6a4cb43f7.gif\" />",
+          "<img src=\"images/e_0420_aeb60d93e4a4.gif\" />",
+          "<img src=\"images/e_0421_9bad7a7803be.gif\" />"
         ],
         "a": 1,
         "ex": "그림은 전향요소가 <tex>\\dfrac{5}{s(s+1)}</tex>인 단위 부궤환 시스템이므로 <tex>\\dfrac{C(s)}{R(s)} = \\dfrac{5/[s(s+1)]}{1 + 5/[s(s+1)]} = \\dfrac{5}{s^2+s+5}</tex>이다.<br>이를 정리하면 <tex>(s^2+s+5)C(s) = 5R(s)</tex>, 시간영역으로 옮기면 <tex>\\ddot{c}(t) + \\dot{c}(t) + 5c(t) = 5r(t)</tex>가 된다.<br><tex>x_1(t)=c(t)</tex>, <tex>x_2(t)=\\dot{c}(t)</tex>로 두면 <tex>\\dot{x}_1(t) = x_2(t)</tex>이고, 위 식에서 <tex>\\dot{x}_2(t) = -5x_1(t) - x_2(t) + 5r(t)</tex>이다."
@@ -11705,7 +11705,7 @@
       },
       {
         "n": 69,
-        "q": "블록선도의 제어시스템은 단위 램프 입력에 대한 정상상태 오차(정상편차)가 0.01이다. 이 제어시스템의 제어요소인 G<sub>C1</sub>(s)의 k는?<br/><img src=\"images/e_0636_d2241bb2624b.gif\" />",
+        "q": "블록선도의 제어시스템은 단위 램프 입력에 대한 정상상태 오차(정상편차)가 0.01이다. 이 제어시스템의 제어요소인 G<sub>C1</sub>(s)의 k는?<br/><img src=\"images/e_0423_d2241bb2624b.gif\" />",
         "o": [
           "0.1",
           "1",
@@ -11717,12 +11717,12 @@
       },
       {
         "n": 70,
-        "q": "블록선도의 전달함수 <img src=\"images/e_0642_6d712951b8e8.gif\" /> 는?<br/><img src=\"images/e_0637_fef7efca9efb.gif\" />",
+        "q": "블록선도의 전달함수 <img src=\"images/e_0429_6d712951b8e8.gif\" /> 는?<br/><img src=\"images/e_0424_fef7efca9efb.gif\" />",
         "o": [
-          "<img src=\"images/e_0638_e7cd1dc400f4.gif\" />",
-          "<img src=\"images/e_0639_a2f7a4c13cff.gif\" />",
-          "<img src=\"images/e_0640_23648742888a.gif\" />",
-          "<img src=\"images/e_0641_cda9316c680a.gif\" />"
+          "<img src=\"images/e_0425_e7cd1dc400f4.gif\" />",
+          "<img src=\"images/e_0426_a2f7a4c13cff.gif\" />",
+          "<img src=\"images/e_0427_23648742888a.gif\" />",
+          "<img src=\"images/e_0428_cda9316c680a.gif\" />"
         ],
         "a": 1,
         "ex": "그림에서 <tex>G(s)</tex>는 입력 쪽에 놓이고 가합점은 <tex>G(s)</tex> 뒤에 있어, <tex>G(s)</tex>의 출력을 <tex>+</tex>로 받고 출력에서 <tex>H(s)</tex>를 거쳐 돌아온 신호를 <tex>-</tex>로 받는다.<br>따라서 <tex>C(s)=G(s)R(s)-H(s)C(s)</tex>이고, 정리하면 <tex>C(s)(1+H(s))=G(s)R(s)</tex>이다.<br>그러므로 <tex>\\frac{C(s)}{R(s)}=\\frac{G(s)}{1+H(s)}</tex>이다.<br>가합점이 <tex>G(s)</tex> 앞이 아니라 뒤에 있어 <tex>G(s)</tex>가 되먹임 루프 안에 들어가지 않으므로 분모는 <tex>1+G(s)H(s)</tex>가 되지 않는다."
@@ -11741,12 +11741,12 @@
       },
       {
         "n": 72,
-        "q": "그림과 같은 H형 4단자 회로망에서 4단자 정수(전송파라미터) A는? (단, V<sub>1</sub>은 입력전압이고, V<sub>2</sub>는 출력전압이고, A는 출력 개방 시 회로망의 전압 이득 <img src=\"images/e_0648_10a225ddd21a.gif\" /> 이다.)<br/><img src=\"images/e_0643_95ac5d68b542.gif\" />",
+        "q": "그림과 같은 H형 4단자 회로망에서 4단자 정수(전송파라미터) A는? (단, V<sub>1</sub>은 입력전압이고, V<sub>2</sub>는 출력전압이고, A는 출력 개방 시 회로망의 전압 이득 <img src=\"images/e_0435_10a225ddd21a.gif\" /> 이다.)<br/><img src=\"images/e_0430_95ac5d68b542.gif\" />",
         "o": [
-          "<img src=\"images/e_0644_6402b2c9c176.gif\" />",
-          "<img src=\"images/e_0645_13f8ae689ddd.gif\" />",
-          "<img src=\"images/e_0646_5e7d6bd36a71.gif\" />",
-          "<img src=\"images/e_0647_ac35d34aa454.gif\" />"
+          "<img src=\"images/e_0431_6402b2c9c176.gif\" />",
+          "<img src=\"images/e_0432_13f8ae689ddd.gif\" />",
+          "<img src=\"images/e_0433_5e7d6bd36a71.gif\" />",
+          "<img src=\"images/e_0434_ac35d34aa454.gif\" />"
         ],
         "a": 2,
         "ex": "그림의 H형 회로는 위쪽 선로에 <tex>Z_1</tex>과 <tex>Z_2</tex>, 아래쪽 선로에 <tex>Z_4</tex>와 <tex>Z_5</tex>가 있고, 가운데 위아래 두 마디를 <tex>Z_3</tex>가 잇는 구조이다.<br>출력을 개방하면 <tex>Z_2</tex>와 <tex>Z_5</tex>에는 전류가 흐르지 않아 전압강하가 없고, 입력전류 <tex>I_1</tex>은 <tex>Z_1</tex>, <tex>Z_3</tex>, <tex>Z_4</tex>를 차례로 지나는 경로로만 흐른다.<br>이때 출력전압은 <tex>Z_3</tex> 양단 전압과 같아 <tex>V_2=I_1 Z_3</tex>이고, 입력전압은 <tex>V_1=I_1(Z_1+Z_3+Z_4)</tex>이다.<br>따라서 <tex>A=\\frac{V_1}{V_2}=\\frac{Z_1+Z_3+Z_4}{Z_3}</tex>이다."
@@ -11789,7 +11789,7 @@
       },
       {
         "n": 76,
-        "q": "그림과 같이 △회로를 Y회로로 등가 변환하였을 때 임피던스 Z<sub>a</sub>[Ω]는?<br/><img src=\"images/e_0649_135cda104439.gif\" />",
+        "q": "그림과 같이 △회로를 Y회로로 등가 변환하였을 때 임피던스 Z<sub>a</sub>[Ω]는?<br/><img src=\"images/e_0436_135cda104439.gif\" />",
         "o": [
           "12",
           "-3 + j6",
@@ -11801,19 +11801,19 @@
       },
       {
         "n": 77,
-        "q": "회로에서 t = 0초일 때 닫혀 있는 스위치 S를 열었다. 이때 <img src=\"images/e_0654_d62bd88776c3.gif\" /> 의 값은? (단, C의 초기 전압은 0[V]이다.)<br/><img src=\"images/e_0650_fcd844bc84ba.gif\" />",
+        "q": "회로에서 t = 0초일 때 닫혀 있는 스위치 S를 열었다. 이때 <img src=\"images/e_0441_d62bd88776c3.gif\" /> 의 값은? (단, C의 초기 전압은 0[V]이다.)<br/><img src=\"images/e_0437_fcd844bc84ba.gif\" />",
         "o": [
-          "<img src=\"images/e_0651_cfa165444f96.gif\" />",
-          "<img src=\"images/e_0652_cfaf3da63c55.gif\" />",
+          "<img src=\"images/e_0438_cfa165444f96.gif\" />",
+          "<img src=\"images/e_0439_cfaf3da63c55.gif\" />",
           "RI",
-          "<img src=\"images/e_0653_2c81b72caf8b.gif\" />"
+          "<img src=\"images/e_0440_2c81b72caf8b.gif\" />"
         ],
         "a": 4,
         "ex": "그림에서 전류원 <tex>I</tex>에 스위치 S와 <tex>C</tex>, <tex>R</tex>가 모두 병렬로 연결되어 있다.<br>S가 닫혀 있는 동안에는 병렬 소자들이 단락되어 <tex>v=0</tex>이고, 커패시터 초기전압도 <tex>0[V]</tex>이므로 전압이 급변할 수 없어 스위치를 연 직후에도 <tex>v(0^+)=0</tex>이다.<br>따라서 <tex>R</tex>에 흐르는 전류는 <tex>\\frac{v(0^+)}{R}=0</tex>이고 전류원의 <tex>I</tex>가 전부 커패시터로 들어간다.<br><tex>I=C\\frac{dv(0^+)}{dt}</tex>이므로 <tex>\\frac{dv(0^+)}{dt}=\\frac{I}{C}</tex>이다."
       },
       {
         "n": 78,
-        "q": "회로에서 전압 V<sub>ab</sub>[V]는?<br/><img src=\"images/e_0655_0d6b51859229.gif\" />",
+        "q": "회로에서 전압 V<sub>ab</sub>[V]는?<br/><img src=\"images/e_0442_0d6b51859229.gif\" />",
         "o": [
           "2",
           "3",
@@ -12422,7 +12422,7 @@
       },
       {
         "n": 28,
-        "q": "그림과 같은 송전계통에서 S점에 3상 단락사고가 발생했을 때 단락전류(A)는 약 얼마인가? (단, 선로의 길이와 리액턴스는 각각 50㎞, 0.6Ω/㎞이다.)<br/><img src=\"images/e_0657_fc978935ff27.gif\" />",
+        "q": "그림과 같은 송전계통에서 S점에 3상 단락사고가 발생했을 때 단락전류(A)는 약 얼마인가? (단, 선로의 길이와 리액턴스는 각각 50㎞, 0.6Ω/㎞이다.)<br/><img src=\"images/e_0444_fc978935ff27.gif\" />",
         "o": [
           "224",
           "324",
@@ -12712,10 +12712,10 @@
         "n": 52,
         "q": "동기발전기에서 동기속도와 극수와의 관계를 옳게 표시한 것은? (단, N:동기속도, P:극수이다.)",
         "o": [
-          "<img src=\"images/e_0658_3375d9b3873a.gif\" />",
-          "<img src=\"images/e_0659_f8cd934a41a1.gif\" />",
-          "<img src=\"images/e_0660_9ea058a9d464.gif\" />",
-          "<img src=\"images/e_0661_e5d84336e2e4.gif\" />"
+          "<img src=\"images/e_0445_3375d9b3873a.gif\" />",
+          "<img src=\"images/e_0446_f8cd934a41a1.gif\" />",
+          "<img src=\"images/e_0447_9ea058a9d464.gif\" />",
+          "<img src=\"images/e_0448_e5d84336e2e4.gif\" />"
         ],
         "a": 2,
         "ex": "동기속도는 <tex>N_s=\\frac{120f}{P}</tex>이므로 주파수가 일정할 때 속도는 극수에 반비례한다.<br>반비례 관계의 그래프는 P가 커질수록 N이 급격히 줄다가 점점 완만해지면서 가로축에 점근하는 아래로 볼록한 감소곡선이다.<br>P에 따라 커지는 곡선이나 직선, 위로 볼록한 산 모양은 <tex>N_s P=120f</tex>라는 일정 곱 관계를 만족하지 못한다."
@@ -12818,7 +12818,7 @@
       },
       {
         "n": 61,
-        "q": "그림의 블록선도와 같이 표현되는 제어시스템에서 A=1, B=1일 때, 블록선도의 출력 C는 약 얼마인가?<br/><img src=\"images/e_0662_9abd14eef28f.gif\" />",
+        "q": "그림의 블록선도와 같이 표현되는 제어시스템에서 A=1, B=1일 때, 블록선도의 출력 C는 약 얼마인가?<br/><img src=\"images/e_0449_9abd14eef28f.gif\" />",
         "o": [
           "0.22",
           "0.33",
@@ -12890,7 +12890,7 @@
       },
       {
         "n": 67,
-        "q": "그림과 같은 제어시스템이 안정하기 위한 k의 범위는?<br/><img src=\"images/e_0663_d6d6806e55f4.gif\" />",
+        "q": "그림과 같은 제어시스템이 안정하기 위한 k의 범위는?<br/><img src=\"images/e_0450_d6d6806e55f4.gif\" />",
         "o": [
           "k＞0",
           "k＞1",
@@ -12902,7 +12902,7 @@
       },
       {
         "n": 68,
-        "q": "그림과 같은 제어시스템의 폐루프 전달함수 <img src=\"images/e_0665_d427fb96ad23.gif\" />에 대한 감도 <img src=\"images/e_0666_f90b9188961b.gif\" />는?<br/><img src=\"images/e_0664_41a88efc0844.gif\" />",
+        "q": "그림과 같은 제어시스템의 폐루프 전달함수 <img src=\"images/e_0452_d427fb96ad23.gif\" />에 대한 감도 <img src=\"images/e_0453_f90b9188961b.gif\" />는?<br/><img src=\"images/e_0451_41a88efc0844.gif\" />",
         "o": [
           "0.5",
           "1",
@@ -12926,7 +12926,7 @@
       },
       {
         "n": 70,
-        "q": "다음 논리회로의 출력 Y는?<br/><img src=\"images/e_0667_a50809c8f60c.gif\" />",
+        "q": "다음 논리회로의 출력 Y는?<br/><img src=\"images/e_0454_a50809c8f60c.gif\" />",
         "o": [
           "A",
           "B",
@@ -12938,7 +12938,7 @@
       },
       {
         "n": 71,
-        "q": "회로에서 저항 1Ω에 흐르는 전류 I(A)는?<br/><img src=\"images/e_0668_4fe843ed7c97.gif\" />",
+        "q": "회로에서 저항 1Ω에 흐르는 전류 I(A)는?<br/><img src=\"images/e_0455_4fe843ed7c97.gif\" />",
         "o": [
           "3",
           "2",
@@ -12950,7 +12950,7 @@
       },
       {
         "n": 72,
-        "q": "그림과 같은 평형 3상회로에서 전원 전압이 V<sub>ab</sub>=200(V)이고 부하 한상의 임피던스가 Z=4+j3(Ω)인 경우 전원과 부하사이 선전류 I<sub>a</sub>는 약 몇 A인가?<br/><img src=\"images/e_0669_7675c2f3e73b.gif\" />",
+        "q": "그림과 같은 평형 3상회로에서 전원 전압이 V<sub>ab</sub>=200(V)이고 부하 한상의 임피던스가 Z=4+j3(Ω)인 경우 전원과 부하사이 선전류 I<sub>a</sub>는 약 몇 A인가?<br/><img src=\"images/e_0456_7675c2f3e73b.gif\" />",
         "o": [
           "40√3∠36.87°",
           "40√3∠-36.87°",
@@ -12974,7 +12974,7 @@
       },
       {
         "n": 74,
-        "q": "그림 (a)와 같은 회로에 대한 구동점 임피던스의 극점과 영점이 각각 그림 (b)에 나타낸 것과 같고 Z(0)=1일 때, 이 회로에서 R(Ω), L(H), C(F)의 값은?<br/><img src=\"images/e_0670_c9df5ea247fe.gif\" />",
+        "q": "그림 (a)와 같은 회로에 대한 구동점 임피던스의 극점과 영점이 각각 그림 (b)에 나타낸 것과 같고 Z(0)=1일 때, 이 회로에서 R(Ω), L(H), C(F)의 값은?<br/><img src=\"images/e_0457_c9df5ea247fe.gif\" />",
         "o": [
           "R=1.0Ω, L=0.1H, C=0.0235F",
           "R=1.0Ω, L=0.2H, C=1.0F",
@@ -12998,7 +12998,7 @@
       },
       {
         "n": 76,
-        "q": "정상상태에서 t=0초인 순간에 스위치 S를 열었다. 이 때 흐르는 전류 i(t)는?<br/><img src=\"images/e_0671_aa1799570404.gif\" />",
+        "q": "정상상태에서 t=0초인 순간에 스위치 S를 열었다. 이 때 흐르는 전류 i(t)는?<br/><img src=\"images/e_0458_aa1799570404.gif\" />",
         "o": [
           "<tex>\\dfrac{V}{R}e^{-\\dfrac{R+r}{L}t}</tex>",
           "<tex>\\dfrac{V}{r}e^{-\\dfrac{R+r}{L}t}</tex>",
@@ -13034,7 +13034,7 @@
       },
       {
         "n": 79,
-        "q": "그림과 같은 함수의 라플라스 변환은?<br/><img src=\"images/e_0672_0e062a90a716.gif\" />",
+        "q": "그림과 같은 함수의 라플라스 변환은?<br/><img src=\"images/e_0459_0e062a90a716.gif\" />",
         "o": [
           "<tex>\\dfrac{1}{s}(e^s-e^{2s})</tex>",
           "<tex>\\dfrac{1}{s}(e^{-s}-e^{-2s})</tex>",
@@ -13343,7 +13343,7 @@
       },
       {
         "n": 4,
-        "q": "그림과 같이 공기 중 2개의 동심 구도체에서 내구(A)에만 전하 Q를 주고 외구(B)를 접지하였을 때 내구(A)의 전위는?<br/><img src=\"images/e_0676_f6fe951e27ae.gif\" />",
+        "q": "그림과 같이 공기 중 2개의 동심 구도체에서 내구(A)에만 전하 Q를 주고 외구(B)를 접지하였을 때 내구(A)의 전위는?<br/><img src=\"images/e_0463_f6fe951e27ae.gif\" />",
         "o": [
           "<tex>\\dfrac{Q}{4\\pi\\epsilon_0}\\left(\\dfrac{1}{a}-\\dfrac{1}{b}+\\dfrac{1}{c}\\right)</tex>",
           "<tex>\\dfrac{Q}{4\\pi\\epsilon_0}\\left(\\dfrac{1}{a}-\\dfrac{1}{b}\\right)</tex>",
@@ -13379,7 +13379,7 @@
       },
       {
         "n": 7,
-        "q": "그림과 같이 극판의 면적이 S(m<sup>2</sup>)인 평행판 커패시터에 유전율이 각각 ε<sub>1</sub>=4, ε<sub>2</sub>=2인 유전체를 채우고 a, b 양단에 V(V)의 전압을 인가했을 때 ε<sub>1</sub>, ε<sub>2</sub>인 유전체 내부의 전계의 세기 E<sub>1</sub>과 E<sub>2</sub>의 관계식은? (단, σ(C/m<sup>2</sup>)는 면전하밀도이다.)<br/><img src=\"images/e_0683_0985988ec4a2.gif\" />",
+        "q": "그림과 같이 극판의 면적이 S(m<sup>2</sup>)인 평행판 커패시터에 유전율이 각각 ε<sub>1</sub>=4, ε<sub>2</sub>=2인 유전체를 채우고 a, b 양단에 V(V)의 전압을 인가했을 때 ε<sub>1</sub>, ε<sub>2</sub>인 유전체 내부의 전계의 세기 E<sub>1</sub>과 E<sub>2</sub>의 관계식은? (단, σ(C/m<sup>2</sup>)는 면전하밀도이다.)<br/><img src=\"images/e_0470_0985988ec4a2.gif\" />",
         "o": [
           "E<sub>1</sub>=2E<sub>2</sub>",
           "E<sub>1</sub>=4E<sub>2</sub>",
@@ -13427,7 +13427,7 @@
       },
       {
         "n": 11,
-        "q": "평균 반지름(r)이 20cm, 단면적(S)이 6cm<sup>2</sup>인 환상 철심에서 권선수(N)가 500회인 코일에 흐르는 전류(I)가 4A일 때 철심 내부에서의 자계의 세기(H)는 약 몇 AT/m인가?<br/><img src=\"images/e_0673_1820ef358ab9.gif\" />",
+        "q": "평균 반지름(r)이 20cm, 단면적(S)이 6cm<sup>2</sup>인 환상 철심에서 권선수(N)가 500회인 코일에 흐르는 전류(I)가 4A일 때 철심 내부에서의 자계의 세기(H)는 약 몇 AT/m인가?<br/><img src=\"images/e_0460_1820ef358ab9.gif\" />",
         "o": [
           "1590",
           "1700",
@@ -13463,7 +13463,7 @@
       },
       {
         "n": 14,
-        "q": "반지름이 r(m)인 반원형 전류 I(A)에 의한 반원의 중심(O)에서 자계의 세기(AT/m)는?<br/><img src=\"images/e_0674_0e970366b39a.gif\" />",
+        "q": "반지름이 r(m)인 반원형 전류 I(A)에 의한 반원의 중심(O)에서 자계의 세기(AT/m)는?<br/><img src=\"images/e_0461_0e970366b39a.gif\" />",
         "o": [
           "2I/r",
           "I/r",
@@ -13499,7 +13499,7 @@
       },
       {
         "n": 17,
-        "q": "그림과 같이 단면적 S(m<sup>2</sup>)가 균일한 환상철심에 권수 N<sub>1</sub>인 A 코일과 권수 N<sub>2</sub>인 B 코일이 있을 때, A코일의 자기 인덕턴스가 L<sub>1</sub>(H)이라면 두 코일의 상호 인덕턴스 M(H)는? (단, 누설자속은 0이다.)<br/><img src=\"images/e_0675_15485e784006.gif\" />",
+        "q": "그림과 같이 단면적 S(m<sup>2</sup>)가 균일한 환상철심에 권수 N<sub>1</sub>인 A 코일과 권수 N<sub>2</sub>인 B 코일이 있을 때, A코일의 자기 인덕턴스가 L<sub>1</sub>(H)이라면 두 코일의 상호 인덕턴스 M(H)는? (단, 누설자속은 0이다.)<br/><img src=\"images/e_0462_15485e784006.gif\" />",
         "o": [
           "<tex>\\dfrac{L_1N_2}{N_1}</tex>",
           "<tex>\\dfrac{N_2}{L_1N_1}</tex>",
@@ -14027,7 +14027,7 @@
       },
       {
         "n": 61,
-        "q": "그림의 제어시스템이 안정하기 위한 K의 범위는?<br/><img src=\"images/e_0677_40cd8bc3fb01.gif\" />",
+        "q": "그림의 제어시스템이 안정하기 위한 K의 범위는?<br/><img src=\"images/e_0464_40cd8bc3fb01.gif\" />",
         "o": [
           "0＜K＜3",
           "0＜K＜4",
@@ -14039,7 +14039,7 @@
       },
       {
         "n": 62,
-        "q": "블록선도의 전달함수가 C(s)/R(s)=10과 같이 되기 위한 조건은?<br/><img src=\"images/e_0678_35b9e46811cd.gif\" />",
+        "q": "블록선도의 전달함수가 C(s)/R(s)=10과 같이 되기 위한 조건은?<br/><img src=\"images/e_0465_35b9e46811cd.gif\" />",
         "o": [
           "<tex>G(s)=\\dfrac{1}{1-H_1(s)-H_2(s)}</tex>",
           "<tex>G(s)=\\dfrac{10}{1-H_1(s)-H_2(s)}</tex>",
@@ -14075,7 +14075,7 @@
       },
       {
         "n": 65,
-        "q": "그림과 같은 신호흐름선도에서 C(s)/R(s) 는?<br/><img src=\"images/e_0679_a8413be38a13.gif\" />",
+        "q": "그림과 같은 신호흐름선도에서 C(s)/R(s) 는?<br/><img src=\"images/e_0466_a8413be38a13.gif\" />",
         "o": [
           "-6/38",
           "6/38",
@@ -14111,12 +14111,12 @@
       },
       {
         "n": 68,
-        "q": "그림의 논리회로와 등가인 논리식은?<br/><img src=\"images/e_0680_b1397a5b2fc0.gif\" />",
+        "q": "그림의 논리회로와 등가인 논리식은?<br/><img src=\"images/e_0467_b1397a5b2fc0.gif\" />",
         "o": [
           "Y=A·B·C·D",
           "Y=A·B+C·D",
-          "<img src=\"images/e_0681_af095eb0f973.gif\" />",
-          "<img src=\"images/e_0682_67a97502d378.gif\" />"
+          "<img src=\"images/e_0468_af095eb0f973.gif\" />",
+          "<img src=\"images/e_0469_67a97502d378.gif\" />"
         ],
         "a": 2,
         "ex": "그림의 세 게이트는 모두 AND 모양 출력에 작은 원이 붙은 NAND이다. 앞단에서 <tex>\\overline{A\\cdot B}</tex>와 <tex>\\overline{C\\cdot D}</tex>가 만들어지고 이 둘이 뒷단 NAND로 들어가므로<br><tex>Y=\\overline{\\overline{A\\cdot B}\\cdot\\overline{C\\cdot D}}=\\overline{\\overline{A\\cdot B}}+\\overline{\\overline{C\\cdot D}}=A\\cdot B+C\\cdot D</tex><br>드모르간 정리로 NAND 3개만 써서 AND-OR를 구현한 회로이다."
@@ -14135,7 +14135,7 @@
       },
       {
         "n": 70,
-        "q": "블록선도의 제어시스템은 단위 램프 입력에 대한 정상상태 오차(정상편차)가 0.01이다. 이 제어시스템의 제어요소인 G<sub>C1</sub>(s)의 k는?<br/><img src=\"images/e_0684_dcad4bca526f.gif\" />",
+        "q": "블록선도의 제어시스템은 단위 램프 입력에 대한 정상상태 오차(정상편차)가 0.01이다. 이 제어시스템의 제어요소인 G<sub>C1</sub>(s)의 k는?<br/><img src=\"images/e_0471_dcad4bca526f.gif\" />",
         "o": [
           "0.1",
           "1",
@@ -14195,12 +14195,12 @@
       },
       {
         "n": 75,
-        "q": "그림과 같은 파형의 라플라스 변환은?<br/><img src=\"images/e_0685_baa17a272f80.gif\" />",
+        "q": "그림과 같은 파형의 라플라스 변환은?<br/><img src=\"images/e_0472_baa17a272f80.gif\" />",
         "o": [
-          "<img src=\"images/e_0686_f424de233405.gif\" />",
-          "<img src=\"images/e_0687_b897f5eadd62.gif\" />",
-          "<img src=\"images/e_0688_4fcc6857eb87.gif\" />",
-          "<img src=\"images/e_0689_11ad7fb66683.gif\" />"
+          "<img src=\"images/e_0473_f424de233405.gif\" />",
+          "<img src=\"images/e_0474_b897f5eadd62.gif\" />",
+          "<img src=\"images/e_0475_4fcc6857eb87.gif\" />",
+          "<img src=\"images/e_0476_11ad7fb66683.gif\" />"
         ],
         "a": 4,
         "ex": "그림의 파형은 <tex>t=0</tex>부터 기울기 1로 올라가 <tex>t=1</tex>에서 값 1이 되고, 다시 기울기 -1로 내려와 <tex>t=2</tex>에서 0이 되는 삼각파다.<br>기울기가 <tex>t=1</tex>에서 -2만큼, <tex>t=2</tex>에서 +1만큼 꺾이므로 <tex>f(t)=t\\,u(t)-2(t-1)u(t-1)+(t-2)u(t-2)</tex>로 쓸 수 있다.<br>램프함수의 변환이 <tex>1/s^2</tex>이고 <tex>a</tex>만큼의 시간이동은 <tex>e^{-as}</tex>를 곱하므로 <tex>F(s)=\\frac{1}{s^2}\\left(1-2e^{-s}+e^{-2s}\\right)</tex>가 된다."
@@ -14231,7 +14231,7 @@
       },
       {
         "n": 78,
-        "q": "회로에서 t=0 초에 전압 v<sub>1</sub>(t)=e<sup>-4t</sup>V를 인가하였을 때 v<sub>2</sub>(t)는 몇 V인가? (단, R=2Ω, L=1H이다.)<br/><img src=\"images/e_0690_ec70bfe4ccf0.gif\" />",
+        "q": "회로에서 t=0 초에 전압 v<sub>1</sub>(t)=e<sup>-4t</sup>V를 인가하였을 때 v<sub>2</sub>(t)는 몇 V인가? (단, R=2Ω, L=1H이다.)<br/><img src=\"images/e_0477_ec70bfe4ccf0.gif\" />",
         "o": [
           "e<sup>-2t</sup>-e<sup>-4t</sup>",
           "2e<sup>-2t</sup>-2e<sup>-4t</sup>",
@@ -14243,7 +14243,7 @@
       },
       {
         "n": 79,
-        "q": "동일한 저항 R(Ω) 6개를 그림과 같이 결선하고 대칭 3상 전압 V(V)를 가하였을 때 전류 I(A)의 크기는?<br/><img src=\"images/e_0691_f8dc7f17f8bd.gif\" />",
+        "q": "동일한 저항 R(Ω) 6개를 그림과 같이 결선하고 대칭 3상 전압 V(V)를 가하였을 때 전류 I(A)의 크기는?<br/><img src=\"images/e_0478_f8dc7f17f8bd.gif\" />",
         "o": [
           "V/R",
           "V/2R",
@@ -14708,7 +14708,7 @@
       },
       {
         "n": 17,
-        "q": "평행 극판 사이의 간격이 d(m)이고 정전용량이 0.3μF인 공기 커패시터가 있다. 그림과 같이 두 극판 사이에 비유전율이 5인 유전체를 절반 두께 만큼 넣었을 때 이 커패시터의 정전용량은 몇 μF 이 되는가?<br/><img src=\"images/e_0692_a3ed412fece7.gif\" />",
+        "q": "평행 극판 사이의 간격이 d(m)이고 정전용량이 0.3μF인 공기 커패시터가 있다. 그림과 같이 두 극판 사이에 비유전율이 5인 유전체를 절반 두께 만큼 넣었을 때 이 커패시터의 정전용량은 몇 μF 이 되는가?<br/><img src=\"images/e_0479_a3ed412fece7.gif\" />",
         "o": [
           "0.01",
           "0.05",
@@ -14732,7 +14732,7 @@
       },
       {
         "n": 19,
-        "q": "평등 전계 중에 유전체 구에 의한 전계 분포가 그림과 같이 되었을 때 ε<sub>1</sub>과 ε<sub>2</sub>의 크기 관계는?<br/><img src=\"images/e_0693_b2ccc9016fd2.gif\" />",
+        "q": "평등 전계 중에 유전체 구에 의한 전계 분포가 그림과 같이 되었을 때 ε<sub>1</sub>과 ε<sub>2</sub>의 크기 관계는?<br/><img src=\"images/e_0480_b2ccc9016fd2.gif\" />",
         "o": [
           "ε<sub>1</sub> ＞ ε<sub>2</sub>",
           "ε<sub>1</sub> ＜ ε<sub>2</sub>",
@@ -15044,7 +15044,7 @@
       },
       {
         "n": 45,
-        "q": "3상 동기발전기에서 그림과 같이 1상의 권선을 서로 똑같은 2조로 나누어 그 1조의 권선전압을 E(V), 각 권선의 전류를 I(A)라 하고 지그재그 Y형(Zigzag Star)으로 결선하는 경우 선간전압(V), 선전류(A) 및 피상전력(VA)은?<br/><img src=\"images/e_0694_5e47435f2949.gif\" />",
+        "q": "3상 동기발전기에서 그림과 같이 1상의 권선을 서로 똑같은 2조로 나누어 그 1조의 권선전압을 E(V), 각 권선의 전류를 I(A)라 하고 지그재그 Y형(Zigzag Star)으로 결선하는 경우 선간전압(V), 선전류(A) 및 피상전력(VA)은?<br/><img src=\"images/e_0481_5e47435f2949.gif\" />",
         "o": [
           "3E, I, √3×3E×I=5.2EI",
           "√3E, 2I, √3×√3E×2I=6EI",
@@ -15260,19 +15260,19 @@
       },
       {
         "n": 63,
-        "q": "그림의 신호흐름선도에서 전달함수 <img src=\"images/e_0700_01946b4c0336.gif\" /> 는?<br/><img src=\"images/e_0695_df12f4774257.gif\" />",
+        "q": "그림의 신호흐름선도에서 전달함수 <img src=\"images/e_0487_01946b4c0336.gif\" /> 는?<br/><img src=\"images/e_0482_df12f4774257.gif\" />",
         "o": [
-          "<img src=\"images/e_0696_974029e09486.gif\" />",
-          "<img src=\"images/e_0697_6ce69d36049c.gif\" />",
-          "<img src=\"images/e_0698_195e1c1394fb.gif\" />",
-          "<img src=\"images/e_0699_25b8336ae667.gif\" />"
+          "<img src=\"images/e_0483_974029e09486.gif\" />",
+          "<img src=\"images/e_0484_6ce69d36049c.gif\" />",
+          "<img src=\"images/e_0485_195e1c1394fb.gif\" />",
+          "<img src=\"images/e_0486_25b8336ae667.gif\" />"
         ],
         "a": 4,
         "ex": "선도의 전향경로는 하나뿐이며 그 이득은 <tex>P_1=1\\cdot a\\cdot a\\cdot 1\\cdot a\\cdot 1=a^3</tex> 이다.<br>아래쪽으로 되돌아가는 이득 <tex>b</tex> 의 가지가 세 개 있고 각각 바로 앞의 <tex>a</tex> 가지와 폐루프를 이루므로 루프이득은 모두 <tex>ab</tex> 이다.<br>왼쪽 두 루프는 가운데 마디를 함께 쓰므로 서로 접촉하고, 오른쪽 루프만 그 두 루프와 마디를 공유하지 않는다. 따라서 비접촉 루프 쌍이 두 개이므로 <tex>\\Delta=1-3ab+2a^2b^2</tex> 이다.<br>전향경로는 세 루프 모두와 접촉하여 <tex>\\Delta_1=1</tex> 이므로 <tex>\\frac{C(s)}{R(s)}=\\frac{a^3}{1-3ab+2a^2b^2}</tex> 이다."
       },
       {
         "n": 64,
-        "q": "그림과 같은 블록선도의 제어시스템에 단위계단 함수가 입력되었을 때 정상상태 오차가 0.01이 되는 a의 값은?<br/><img src=\"images/e_0701_191e9c30cfc7.gif\" />",
+        "q": "그림과 같은 블록선도의 제어시스템에 단위계단 함수가 입력되었을 때 정상상태 오차가 0.01이 되는 a의 값은?<br/><img src=\"images/e_0488_191e9c30cfc7.gif\" />",
         "o": [
           "0.2",
           "0.6",
@@ -15284,7 +15284,7 @@
       },
       {
         "n": 65,
-        "q": "그림과 같은 보드선도의 이득선도를 갖는 제어시스템의 전달함수는?<br/><img src=\"images/e_0702_ff8b4e86c4f0.gif\" />",
+        "q": "그림과 같은 보드선도의 이득선도를 갖는 제어시스템의 전달함수는?<br/><img src=\"images/e_0489_ff8b4e86c4f0.gif\" />",
         "o": [
           "<tex>G(s)=\\dfrac{10}{(s+1)(s+10)}</tex>",
           "<tex>G(s)=\\dfrac{10}{(s+1)(10s+1)}</tex>",
@@ -15296,7 +15296,7 @@
       },
       {
         "n": 66,
-        "q": "그림과 같은 블록선도의 전달함수 <tex>\\dfrac{C(s)}{R(s)}</tex> 는?<br/><img src=\"images/e_0703_cf9a2fb71292.gif\" />",
+        "q": "그림과 같은 블록선도의 전달함수 <tex>\\dfrac{C(s)}{R(s)}</tex> 는?<br/><img src=\"images/e_0490_cf9a2fb71292.gif\" />",
         "o": [
           "<tex>\\dfrac{G(s)H_1(s)H_2(s)}{1+G(s)H_1(s)H_2(s)}</tex>",
           "<tex>\\dfrac{G(s)}{1+G(s)H_1(s)H_2(s)}</tex>",
@@ -15308,12 +15308,12 @@
       },
       {
         "n": 67,
-        "q": "그림과 같은 논리회로와 등가인 것은?<br/><img src=\"images/e_0704_ec6f0a69f388.gif\" />",
+        "q": "그림과 같은 논리회로와 등가인 것은?<br/><img src=\"images/e_0491_ec6f0a69f388.gif\" />",
         "o": [
-          "<img src=\"images/e_0705_7111738a4285.gif\" />",
-          "<img src=\"images/e_0706_dd176c8563b1.gif\" />",
-          "<img src=\"images/e_0707_58d4b6efdb10.gif\" />",
-          "<img src=\"images/e_0708_30959de4f858.gif\" />"
+          "<img src=\"images/e_0492_7111738a4285.gif\" />",
+          "<img src=\"images/e_0493_dd176c8563b1.gif\" />",
+          "<img src=\"images/e_0494_58d4b6efdb10.gif\" />",
+          "<img src=\"images/e_0495_30959de4f858.gif\" />"
         ],
         "a": 2,
         "ex": "그림에서 맨 위 AND는 A와 B를 반전시킨 신호를 받아 <tex>A\\bar{B}</tex>, 가운데 AND는 A를 반전시킨 신호와 B를 받아 <tex>\\bar{A}B</tex>, 맨 아래 AND는 A와 B를 그대로 받아 <tex>AB</tex> 를 만들고, 세 출력이 OR로 합쳐져 Y가 된다.<br>따라서 <tex>Y=A\\bar{B}+\\bar{A}B+AB=A(\\bar{B}+B)+\\bar{A}B=A+\\bar{A}B=A+B</tex> 이다.<br>진리표로 보아도 A와 B가 모두 0일 때만 세 AND가 모두 0이어서 Y=0이고 나머지 경우는 Y=1이므로, 입력 A, B를 받는 OR 게이트 하나와 등가이다."
@@ -15322,17 +15322,17 @@
         "n": 68,
         "q": "다음의 개루프 전달함수에 대한 근궤적의 점근선이 실수축과 만나는 교차점은?<br/><tex>G(s)H(s)=\\dfrac{K(s+3)}{s^{2}(s+1)(s+3)(s+4)}</tex>",
         "o": [
-          "<img src=\"images/e_0709_89b487ef8895.gif\" />",
-          "<img src=\"images/e_0710_dba69067b3d5.gif\" />",
-          "<img src=\"images/e_0711_a7525e35765a.gif\" />",
-          "<img src=\"images/e_0712_23a8496084e1.gif\" />"
+          "<img src=\"images/e_0496_89b487ef8895.gif\" />",
+          "<img src=\"images/e_0497_dba69067b3d5.gif\" />",
+          "<img src=\"images/e_0498_a7525e35765a.gif\" />",
+          "<img src=\"images/e_0499_23a8496084e1.gif\" />"
         ],
         "a": 4,
         "ex": "주어진 개루프 전달함수의 극점은 <tex>s=0,\\ 0,\\ -1,\\ -3,\\ -4</tex> 로 <tex>n=5</tex> 개이고 영점은 <tex>s=-3</tex> 하나로 <tex>m=1</tex> 이다.<br>점근선이 실수축과 만나는 점은 <tex>\\sigma=\\frac{\\sum p-\\sum z}{n-m}</tex> 이므로<br><tex>\\sigma=\\frac{(0+0-1-3-4)-(-3)}{5-1}=\\frac{-8+3}{4}=-\\frac{5}{4}</tex> 이다.<br>분자와 분모의 <tex>s+3</tex> 을 먼저 약분해도 극점 <tex>0,0,-1,-4</tex> 에 영점이 없어 <tex>\\sigma=\\frac{-5}{4}</tex> 로 같다."
       },
       {
         "n": 69,
-        "q": "블록선도에서 ⓐ에 해당하는 신호는?<br/><img src=\"images/e_0713_de13d6ab2d78.gif\" />",
+        "q": "블록선도에서 ⓐ에 해당하는 신호는?<br/><img src=\"images/e_0500_de13d6ab2d78.gif\" />",
         "o": [
           "조작량",
           "제어량",
@@ -15346,10 +15346,10 @@
         "n": 70,
         "q": "다음의 미분방정식과 같이 표현되는 제어시스템이 있다. 이 제어시스템을 상태방정식 <tex>\\dot{x}=Ax+Bu</tex> 로 나타내었을 때 시스템 행렬 A는?<br/><tex>\\dfrac{d^{3}C(t)}{dt^{3}}+5\\dfrac{d^{2}C(t)}{dt^{2}}+\\dfrac{dC(t)}{dt}+2C(t)=r(t)</tex>",
         "o": [
-          "<img src=\"images/e_0714_942441181add.gif\" />",
-          "<img src=\"images/e_0715_cfd8a45d7ffc.gif\" />",
-          "<img src=\"images/e_0716_77409924099d.gif\" />",
-          "<img src=\"images/e_0717_70ca357d4892.gif\" />"
+          "<img src=\"images/e_0501_942441181add.gif\" />",
+          "<img src=\"images/e_0502_cfd8a45d7ffc.gif\" />",
+          "<img src=\"images/e_0503_77409924099d.gif\" />",
+          "<img src=\"images/e_0504_70ca357d4892.gif\" />"
         ],
         "a": 1,
         "ex": "주어진 식은 <tex>\\dfrac{d^3c(t)}{dt^3}+5\\dfrac{d^2c(t)}{dt^2}+\\dfrac{dc(t)}{dt}+2c(t)=r(t)</tex> 이다.<br>상태변수를 <tex>x_1=c(t)</tex>, <tex>x_2=\\dot{c}(t)</tex>, <tex>x_3=\\ddot{c}(t)</tex> 로 잡으면 <tex>\\dot{x}_1=x_2</tex>, <tex>\\dot{x}_2=x_3</tex> 이고, 최고차항을 넘기면 <tex>\\dot{x}_3=-2x_1-x_2-5x_3+r(t)</tex> 가 된다.<br>따라서 앞의 두 행은 대각선 바로 오른쪽 자리에 1이 놓이고, 마지막 행은 낮은 차수부터의 계수에 음부호를 붙인 <tex>[-2\\ \\ -1\\ \\ -5]</tex> 가 되므로 <tex>A=\\begin{bmatrix}0&1&0\\\\0&0&1\\\\-2&-1&-5\\end{bmatrix}</tex> 이다."
@@ -15380,7 +15380,7 @@
       },
       {
         "n": 73,
-        "q": "그림의 회로에서 120V와 30V의 전압원(능동소자)에서의 전력은 각각 몇 W인가? (단, 전압원(능동소자)에서 공급 또는 발생하는 전력은 양수(+)이고, 소비 또는 흡수하는 전력은 음수(-)이다.)<br/><img src=\"images/e_0718_781a99023e34.gif\" />",
+        "q": "그림의 회로에서 120V와 30V의 전압원(능동소자)에서의 전력은 각각 몇 W인가? (단, 전압원(능동소자)에서 공급 또는 발생하는 전력은 양수(+)이고, 소비 또는 흡수하는 전력은 음수(-)이다.)<br/><img src=\"images/e_0505_781a99023e34.gif\" />",
         "o": [
           "240W, 60W",
           "240W, -60W",
@@ -15394,17 +15394,17 @@
         "n": 74,
         "q": "각 상의 전압이 다음과 같을 때 영상분 전압(V)의 순시치는? (단, 3상 전압의 상순은 a-b-c이다.)<br/><tex>v_{a}(t)=40\\sin\\omega t\\,(\\mathrm{V})</tex><br/><tex>v_{b}(t)=40\\sin\\left(\\omega t-\\dfrac{\\pi}{2}\\right)(\\mathrm{V})</tex><br/><tex>v_{c}(t)=40\\sin\\left(\\omega t+\\dfrac{\\pi}{2}\\right)(\\mathrm{V})</tex>",
         "o": [
-          "<img src=\"images/e_0719_22a68ac4a770.gif\" />",
-          "<img src=\"images/e_0720_fef4f492aad4.gif\" />",
-          "<img src=\"images/e_0721_7736ec2f2514.gif\" />",
-          "<img src=\"images/e_0722_82d160a76252.gif\" />"
+          "<img src=\"images/e_0506_22a68ac4a770.gif\" />",
+          "<img src=\"images/e_0507_fef4f492aad4.gif\" />",
+          "<img src=\"images/e_0508_7736ec2f2514.gif\" />",
+          "<img src=\"images/e_0509_82d160a76252.gif\" />"
         ],
         "a": 2,
         "ex": "영상분 전압은 세 상 전압의 평균이므로 <tex>v_0=\\dfrac{1}{3}\\left(v_a+v_b+v_c\\right)</tex> 이다.<br>그림의 <tex>v_b=40\\sin\\left(\\omega t-\\dfrac{\\pi}{2}\\right)=-40\\cos\\omega t</tex>, <tex>v_c=40\\sin\\left(\\omega t+\\dfrac{\\pi}{2}\\right)=40\\cos\\omega t</tex> 이므로 두 항의 여현 성분이 서로 상쇄된다.<br>따라서 <tex>v_a+v_b+v_c=40\\sin\\omega t</tex> 이고 <tex>v_0=\\dfrac{40}{3}\\sin\\omega t\\,[\\mathrm{V}]</tex> 이다."
       },
       {
         "n": 75,
-        "q": "그림과 같이 3상 평형의 순저항 부하에 단상 전력계를 연결하였을 때 전력계가 W(W)를 지시하였다. 이 3상 부하에서 소모하는 전체 전력(W)는?<br/><img src=\"images/e_0723_6e8c1c9ebbca.gif\" />",
+        "q": "그림과 같이 3상 평형의 순저항 부하에 단상 전력계를 연결하였을 때 전력계가 W(W)를 지시하였다. 이 3상 부하에서 소모하는 전체 전력(W)는?<br/><img src=\"images/e_0510_6e8c1c9ebbca.gif\" />",
         "o": [
           "2W",
           "3W",
@@ -15428,7 +15428,7 @@
       },
       {
         "n": 77,
-        "q": "그림의 회로에서 t=0s에 스위치(S)를 닫은 후 t=1s일 때 이 회로에 흐르는 전류는 약 몇 A인가?<br/><img src=\"images/e_0724_d54ca0043f8c.gif\" />",
+        "q": "그림의 회로에서 t=0s에 스위치(S)를 닫은 후 t=1s일 때 이 회로에 흐르는 전류는 약 몇 A인가?<br/><img src=\"images/e_0511_d54ca0043f8c.gif\" />",
         "o": [
           "2.52",
           "3.16",
@@ -15452,7 +15452,7 @@
       },
       {
         "n": 79,
-        "q": "그림의 회로가 정저항 회로가 되기 위한 L(mH)은? (단, R=10Ω, C=1000㎌이다.)<br/><img src=\"images/e_0725_87416debf2f7.gif\" />",
+        "q": "그림의 회로가 정저항 회로가 되기 위한 L(mH)은? (단, R=10Ω, C=1000㎌이다.)<br/><img src=\"images/e_0512_87416debf2f7.gif\" />",
         "o": [
           "1",
           "10",
@@ -15761,7 +15761,7 @@
       },
       {
         "n": 4,
-        "q": "평행 극판 사이에 유전율이 각각 ε<sub>1</sub>, ε<sub>2</sub> 인 유전체를 그림과 같이 채우고, 극판 사이에 일정한 전압을 걸었을 때 두 유전체 사이에 작용하는 힘은? (단, ε<sub>1</sub> ＞ ε<sub>2</sub>)<br/><img src=\"images/e_0730_5c29dad65a01.gif\" />",
+        "q": "평행 극판 사이에 유전율이 각각 ε<sub>1</sub>, ε<sub>2</sub> 인 유전체를 그림과 같이 채우고, 극판 사이에 일정한 전압을 걸었을 때 두 유전체 사이에 작용하는 힘은? (단, ε<sub>1</sub> ＞ ε<sub>2</sub>)<br/><img src=\"images/e_0517_5c29dad65a01.gif\" />",
         "o": [
           "ⓐ의 방향",
           "ⓑ의 방향",
@@ -15833,7 +15833,7 @@
       },
       {
         "n": 10,
-        "q": "그림은 커패시터의 유전체 내에 흐르는 변위전류를 보여준다. 커패시터의 전극 면적을 S(m<sup>2</sup>), 전극에 축적된 전하를 q(C), 전극의 표면전하 밀도를 σ(C/m<sup>2</sup>), 전극 사이의 전속밀도를 D(C/m<sup>2</sup>)라 하면 변위전류밀도 i<sub>d</sub>(A/m<sup>2</sup>)는?<br/><img src=\"images/e_0726_ad19c43b8987.gif\" />",
+        "q": "그림은 커패시터의 유전체 내에 흐르는 변위전류를 보여준다. 커패시터의 전극 면적을 S(m<sup>2</sup>), 전극에 축적된 전하를 q(C), 전극의 표면전하 밀도를 σ(C/m<sup>2</sup>), 전극 사이의 전속밀도를 D(C/m<sup>2</sup>)라 하면 변위전류밀도 i<sub>d</sub>(A/m<sup>2</sup>)는?<br/><img src=\"images/e_0513_ad19c43b8987.gif\" />",
         "o": [
           "<tex>\\dfrac{\\partial D}{\\partial t}</tex>",
           "<tex>\\dfrac{\\partial q}{\\partial t}</tex>",
@@ -15869,7 +15869,7 @@
       },
       {
         "n": 13,
-        "q": "그림과 같이 점 O를 중심으로 반지름이 a(m)인 구도체 1과 안쪽 반지름이 b(m)이고 바깥쪽 반지름이 C(m)인 구도체 2가 있다. 이 도체계에서 전위계수 P<sub>11</sub>(1/F)에 해당하는 것은?<br/><img src=\"images/e_0727_0bf05ee97f06.gif\" />",
+        "q": "그림과 같이 점 O를 중심으로 반지름이 a(m)인 구도체 1과 안쪽 반지름이 b(m)이고 바깥쪽 반지름이 C(m)인 구도체 2가 있다. 이 도체계에서 전위계수 P<sub>11</sub>(1/F)에 해당하는 것은?<br/><img src=\"images/e_0514_0bf05ee97f06.gif\" />",
         "o": [
           "<tex>\\dfrac{1}{4\\pi\\epsilon}\\dfrac{1}{a}</tex>",
           "<tex>\\dfrac{1}{4\\pi\\epsilon}\\left(\\dfrac{1}{a}-\\dfrac{1}{b}\\right)</tex>",
@@ -15893,7 +15893,7 @@
       },
       {
         "n": 15,
-        "q": "그림과 같이 평행한 무한장 직선의 두 도선에 I(A), 4I(A)인 전류가 각각 흐른다. 두 도선 사이 점 P에서의 자계의 세기가 0 이라면 a/b 는?<br/><img src=\"images/e_0728_4fac6b850853.gif\" />",
+        "q": "그림과 같이 평행한 무한장 직선의 두 도선에 I(A), 4I(A)인 전류가 각각 흐른다. 두 도선 사이 점 P에서의 자계의 세기가 0 이라면 a/b 는?<br/><img src=\"images/e_0515_4fac6b850853.gif\" />",
         "o": [
           "2",
           "4",
@@ -16157,7 +16157,7 @@
       },
       {
         "n": 37,
-        "q": "그림과 같이 지지점 A, B, C에는 고저차가 없으며, 경간 AB와 BC 사이에 전선이 가설되어 그 이도가 각각 12cm 이다. 지지점 B에서 전선이 떨어져 전선의 이도가 D로 되었다면 D의 길이(cm)는? (단, 지지점 B는 A와 C의 중점이며 지지점 B에서 전선이 떨어지기 전, 후의 길이는 같다.)<br/><img src=\"images/e_0729_fd5de3f0721e.gif\" />",
+        "q": "그림과 같이 지지점 A, B, C에는 고저차가 없으며, 경간 AB와 BC 사이에 전선이 가설되어 그 이도가 각각 12cm 이다. 지지점 B에서 전선이 떨어져 전선의 이도가 D로 되었다면 D의 길이(cm)는? (단, 지지점 B는 A와 C의 중점이며 지지점 B에서 전선이 떨어지기 전, 후의 길이는 같다.)<br/><img src=\"images/e_0516_fd5de3f0721e.gif\" />",
         "o": [
           "17",
           "24",
@@ -16445,7 +16445,7 @@
       },
       {
         "n": 61,
-        "q": "다음 블록선도의 전달함수 <tex>\\left(\\dfrac{C(s)}{R(s)}\\right)</tex> 는?<br/><img src=\"images/e_0731_137fa1843692.gif\" />",
+        "q": "다음 블록선도의 전달함수 <tex>\\left(\\dfrac{C(s)}{R(s)}\\right)</tex> 는?<br/><img src=\"images/e_0518_137fa1843692.gif\" />",
         "o": [
           "10/9",
           "10/13",
@@ -16473,8 +16473,8 @@
         "o": [
           "Y = A",
           "Y = B",
-          "<img src=\"images/e_0732_d802c565d790.gif\" />",
-          "<img src=\"images/e_0733_43d05a5ae7e7.gif\" />"
+          "<img src=\"images/e_0519_d802c565d790.gif\" />",
+          "<img src=\"images/e_0520_43d05a5ae7e7.gif\" />"
         ],
         "a": 2,
         "ex": "그림의 논리식은 <tex>Y=(A+B)(\\overline{A}+B)</tex>이다.<br>전개하면 <tex>Y=A\\overline{A}+AB+\\overline{A}B+BB</tex>이고, <tex>A\\overline{A}=0</tex>, <tex>BB=B</tex>이므로 <tex>Y=AB+\\overline{A}B+B</tex>이다.<br><tex>AB+\\overline{A}B=B(A+\\overline{A})=B</tex>이므로 <tex>Y=B+B=B</tex>가 된다.<br>분배법칙 <tex>(X+A)(X+\\overline{A})=X+A\\overline{A}=X</tex>에서 <tex>X=B</tex>로 두어도 곧바로 <tex>Y=B</tex>임을 알 수 있다."
@@ -16519,10 +16519,10 @@
         "n": 67,
         "q": "다음의 상태방정식으로 표현되는 시스템의 상태천이 행렬은?<br/><tex>\\begin{bmatrix}\\dfrac{d}{dt}x_{1}\\\\[4pt]\\dfrac{d}{dt}x_{2}\\end{bmatrix}=\\begin{bmatrix}0&1\\\\-3&-4\\end{bmatrix}\\begin{bmatrix}x_{1}\\\\x_{2}\\end{bmatrix}</tex>",
         "o": [
-          "<img src=\"images/e_0734_0838d2c843b8.gif\" />",
-          "<img src=\"images/e_0735_9d746e191ab2.gif\" />",
-          "<img src=\"images/e_0736_787ff1a9ebb0.gif\" />",
-          "<img src=\"images/e_0737_97cd8fc89c46.gif\" />"
+          "<img src=\"images/e_0521_0838d2c843b8.gif\" />",
+          "<img src=\"images/e_0522_9d746e191ab2.gif\" />",
+          "<img src=\"images/e_0523_787ff1a9ebb0.gif\" />",
+          "<img src=\"images/e_0524_97cd8fc89c46.gif\" />"
         ],
         "a": 2,
         "ex": "그림의 상태방정식에서 계수행렬은 <tex>A=\\begin{bmatrix}0 & 1\\\\ -3 & -4\\end{bmatrix}</tex>이므로 <tex>sI-A=\\begin{bmatrix}s & -1\\\\ 3 & s+4\\end{bmatrix}</tex>, <tex>\\det(sI-A)=s^{2}+4s+3=(s+1)(s+3)</tex>이다.<br>따라서 <tex>(sI-A)^{-1}=\\frac{1}{(s+1)(s+3)}\\begin{bmatrix}s+4 & 1\\\\ -3 & s\\end{bmatrix}</tex>이고, 상태천이행렬은 이것의 역라플라스 변환이다.<br>각 원소를 부분분수로 나누면 <tex>\\frac{s+4}{(s+1)(s+3)}\\to 1.5e^{-t}-0.5e^{-3t}</tex>, <tex>\\frac{1}{(s+1)(s+3)}\\to 0.5e^{-t}-0.5e^{-3t}</tex>, <tex>\\frac{-3}{(s+1)(s+3)}\\to -1.5e^{-t}+1.5e^{-3t}</tex>, <tex>\\frac{s}{(s+1)(s+3)}\\to -0.5e^{-t}+1.5e^{-3t}</tex>이다.<br>고유값이 <tex>-1</tex>과 <tex>-3</tex>이므로 지수항은 <tex>e^{-t}</tex>와 <tex>e^{-3t}</tex>뿐이며, 위 네 원소를 그대로 배열한 행렬이 답이다."
@@ -16541,12 +16541,12 @@
       },
       {
         "n": 69,
-        "q": "그림의 신호흐름도를 미분방정식으로 표현한 것으로 옳은 것은? (단, 모든 초기 값은 0이다.)<br/><img src=\"images/e_0738_b09c14262f7f.gif\" />",
+        "q": "그림의 신호흐름도를 미분방정식으로 표현한 것으로 옳은 것은? (단, 모든 초기 값은 0이다.)<br/><img src=\"images/e_0525_b09c14262f7f.gif\" />",
         "o": [
-          "<img src=\"images/e_0739_2bcac1f9f3ca.gif\" />",
-          "<img src=\"images/e_0740_8f22fceb71fb.gif\" />",
-          "<img src=\"images/e_0741_a3c480bda62e.gif\" />",
-          "<img src=\"images/e_0742_5b822a9d71f8.gif\" />"
+          "<img src=\"images/e_0526_2bcac1f9f3ca.gif\" />",
+          "<img src=\"images/e_0527_8f22fceb71fb.gif\" />",
+          "<img src=\"images/e_0528_a3c480bda62e.gif\" />",
+          "<img src=\"images/e_0529_5b822a9d71f8.gif\" />"
         ],
         "a": 1,
         "ex": "그림의 전향경로는 <tex>1\\cdot\\frac{1}{s}\\cdot\\frac{1}{s}\\cdot 1=\\frac{1}{s^2}</tex> 하나뿐이다.<br>귀환가지는 두 개로, <tex>\\frac{1}{s}</tex> 하나만 지나 되돌아오는 <tex>-3</tex> 가지가 <tex>L_1=\\frac{1}{s}\\times(-3)=-\\frac{3}{s}</tex>, <tex>\\frac{1}{s}</tex> 두 개를 지나 되돌아오는 <tex>-2</tex> 가지가 <tex>L_2=\\frac{1}{s}\\cdot\\frac{1}{s}\\times(-2)=-\\frac{2}{s^2}</tex> 이며 두 루프는 서로 접촉하므로 <tex>\\Delta=1-(L_1+L_2)=1+\\frac{3}{s}+\\frac{2}{s^2}</tex> 이다.<br>따라서 <tex>\\frac{C(s)}{R(s)}=\\frac{1/s^2}{1+3/s+2/s^2}=\\frac{1}{s^2+3s+2}</tex> 이고, <tex>(s^2+3s+2)C(s)=R(s)</tex> 를 초기값이 0인 조건에서 시간영역으로 되돌리면 <tex>\\frac{d^2c(t)}{dt^2}+3\\frac{dc(t)}{dt}+2c(t)=r(t)</tex> 가 된다."
@@ -16565,7 +16565,7 @@
       },
       {
         "n": 71,
-        "q": "회로에서 6Ω에 흐르는 전류(A)는?<br/><img src=\"images/e_0743_64e2312cc2b1.gif\" />",
+        "q": "회로에서 6Ω에 흐르는 전류(A)는?<br/><img src=\"images/e_0530_64e2312cc2b1.gif\" />",
         "o": [
           "2.5",
           "5",
@@ -16601,7 +16601,7 @@
       },
       {
         "n": 74,
-        "q": "그림과 같은 T형 4단자 회로의 임피던스 파라미터 Z<sub>2</sub><sub>2</sub>는?<br/><img src=\"images/e_0744_f24c070eb96b.gif\" />",
+        "q": "그림과 같은 T형 4단자 회로의 임피던스 파라미터 Z<sub>2</sub><sub>2</sub>는?<br/><img src=\"images/e_0531_f24c070eb96b.gif\" />",
         "o": [
           "Z<sub>3</sub>",
           "Z<sub>1</sub> + Z<sub>2</sub>",
@@ -16613,7 +16613,7 @@
       },
       {
         "n": 75,
-        "q": "그림과 같은 부하에 선간전압이 V<sub>ab</sub> = 100∠30°(V)인 평형 3상 전압을 가했을 때 선전류 I<sub>a</sub>(A)는?<br/><img src=\"images/e_0745_32cb375caa8d.gif\" />",
+        "q": "그림과 같은 부하에 선간전압이 V<sub>ab</sub> = 100∠30°(V)인 평형 3상 전압을 가했을 때 선전류 I<sub>a</sub>(A)는?<br/><img src=\"images/e_0532_32cb375caa8d.gif\" />",
         "o": [
           "<tex>\\dfrac{100}{\\sqrt{3}}\\left(\\dfrac{1}{R}+j3\\omega C\\right)</tex>",
           "<tex>100\\left(\\dfrac{1}{R}+j\\sqrt{3}\\omega C\\right)</tex>",
@@ -16637,7 +16637,7 @@
       },
       {
         "n": 77,
-        "q": "그림 (a)의 Y결선 회로를 그림 (b)의 △결선회로로 등가 변환했을 때 R<sub>ab</sub>, R<sub>bc</sub>, R<sub>ca</sub>는 각각 몇 Ω 인가? (단, R<sub>a</sub> = 2Ω, R<sub>b</sub> = 3Ω, R<sub>c</sub> = 4Ω)<br/><img src=\"images/e_0746_1e4fa572e3d3.gif\" />",
+        "q": "그림 (a)의 Y결선 회로를 그림 (b)의 △결선회로로 등가 변환했을 때 R<sub>ab</sub>, R<sub>bc</sub>, R<sub>ca</sub>는 각각 몇 Ω 인가? (단, R<sub>a</sub> = 2Ω, R<sub>b</sub> = 3Ω, R<sub>c</sub> = 4Ω)<br/><img src=\"images/e_0533_1e4fa572e3d3.gif\" />",
         "o": [
           "<tex>R_{ab}=\\dfrac{6}{9},\\ R_{bc}=\\dfrac{12}{9},\\ R_{ca}=\\dfrac{9}{8}</tex>",
           "<tex>R_{ab}=\\dfrac{1}{3},\\ R_{bc}=1,\\ R_{ca}=\\dfrac{1}{2}</tex>",
@@ -16661,7 +16661,7 @@
       },
       {
         "n": 79,
-        "q": "회로에서 <img src=\"images/e_0748_64b77fb2d726.gif\" /> , I<sub>3</sub>= 5.0(A), Z<sub>3</sub> = 1.0Ω 일 때 부하(Z<sub>1</sub>, Z<sub>2</sub>, Z<sub>3</sub>) 전체에 대한 복소 전력은 약 몇 VA 인가?<br/><img src=\"images/e_0747_7c0549ca6690.gif\" />",
+        "q": "회로에서 <img src=\"images/e_0535_64b77fb2d726.gif\" /> , I<sub>3</sub>= 5.0(A), Z<sub>3</sub> = 1.0Ω 일 때 부하(Z<sub>1</sub>, Z<sub>2</sub>, Z<sub>3</sub>) 전체에 대한 복소 전력은 약 몇 VA 인가?<br/><img src=\"images/e_0534_7c0549ca6690.gif\" />",
         "o": [
           "55.3 - j7.5",
           "55.3 + j7.5",
@@ -17018,7 +17018,7 @@
       },
       {
         "n": 8,
-        "q": "그림과 같이 단면적 S(m<sup>2</sup>)가 균일한 환상철심에 권수 N<sub>1</sub>인 A 코일과 권수 N<sub>2</sub>인 B 코일이 있을 때, A코일의 자기 인덕턴스가 L<sub>1</sub>(H)이라면 두 코일의 상호 인덕턴스 M(H)는? (단, 누설자속은 0이다.)<br/><img src=\"images/e_0675_15485e784006.gif\" />",
+        "q": "그림과 같이 단면적 S(m<sup>2</sup>)가 균일한 환상철심에 권수 N<sub>1</sub>인 A 코일과 권수 N<sub>2</sub>인 B 코일이 있을 때, A코일의 자기 인덕턴스가 L<sub>1</sub>(H)이라면 두 코일의 상호 인덕턴스 M(H)는? (단, 누설자속은 0이다.)<br/><img src=\"images/e_0462_15485e784006.gif\" />",
         "o": [
           "<tex>\\dfrac{N_1}{L_1N_2}</tex>",
           "<tex>\\dfrac{L_1N_2}{N_1}</tex>",
@@ -17774,7 +17774,7 @@
       },
       {
         "n": 71,
-        "q": "다음 블록선도의 전달함수 <tex>\\left(\\dfrac{C(s)}{R(s)}\\right)</tex> 는?<br/><img src=\"images/e_0731_137fa1843692.gif\" />",
+        "q": "다음 블록선도의 전달함수 <tex>\\left(\\dfrac{C(s)}{R(s)}\\right)</tex> 는?<br/><img src=\"images/e_0518_137fa1843692.gif\" />",
         "o": [
           "10/9",
           "10/13",
@@ -20657,7 +20657,7 @@
       },
       {
         "n": 9,
-        "q": "중심은 원점에 있고 반지름 a[m]인 원형 선도체가 z=0인 평면에 있다. 도체에 선전하밀도 ρ<sub>L</sub>[C/m]가 분포되어 있을 때 z=b[m]인 점에서 전계 E[V/m]는? (단, a<sub>r</sub>, a<sub>z</sub>는 원통 좌표계에서 r 및 z 방향의 단위벡터이다.)<br/><img src=\"images/e_0390_f21ea458183b.gif\" />",
+        "q": "중심은 원점에 있고 반지름 a[m]인 원형 선도체가 z=0인 평면에 있다. 도체에 선전하밀도 ρ<sub>L</sub>[C/m]가 분포되어 있을 때 z=b[m]인 점에서 전계 E[V/m]는? (단, a<sub>r</sub>, a<sub>z</sub>는 원통 좌표계에서 r 및 z 방향의 단위벡터이다.)<br/><img src=\"images/e_0177_f21ea458183b.gif\" />",
         "o": [
           "<tex>\\dfrac{ab\\rho_L}{4\\pi\\varepsilon_0(a^2+b^2)}a_z</tex>",
           "<tex>\\dfrac{ab\\rho_L}{4\\varepsilon_0(a^2+b^2)^{\\dfrac{3}{2}}}a_z</tex>",
@@ -21449,7 +21449,7 @@
       },
       {
         "n": 75,
-        "q": "선간 전압이 V<sub>ab</sub>(V)인 3상 평형 전원에 대칭 부하 R(Ω)이 그림과 같이 접속되어 있을 때, a, b 두 상간에 접속된 전력계의 지시 값이 W(W)라면 C상 전류의 크기(A)는?<br/><img src=\"images/e_0590_dbef59a075c8.gif\" />",
+        "q": "선간 전압이 V<sub>ab</sub>(V)인 3상 평형 전원에 대칭 부하 R(Ω)이 그림과 같이 접속되어 있을 때, a, b 두 상간에 접속된 전력계의 지시 값이 W(W)라면 C상 전류의 크기(A)는?<br/><img src=\"images/e_0377_dbef59a075c8.gif\" />",
         "o": [
           "<tex>\\dfrac{\\sqrt{3}W}{V_{ab}}</tex>",
           "<tex>\\dfrac{2W}{3V_{ab}}</tex>",
@@ -22638,8 +22638,8 @@
         "o": [
           "Y = A",
           "Y = B",
-          "<img src=\"images/e_0732_d802c565d790.gif\" />",
-          "<img src=\"images/e_0733_43d05a5ae7e7.gif\" />"
+          "<img src=\"images/e_0519_d802c565d790.gif\" />",
+          "<img src=\"images/e_0520_43d05a5ae7e7.gif\" />"
         ],
         "a": 2,
         "ex": "그림의 논리식은 <tex>Y=(A+B)(\\overline{A}+B)</tex>이다.<br>전개하면 <tex>Y=A\\overline{A}+AB+\\overline{A}B+BB</tex>이고, <tex>A\\overline{A}=0</tex>, <tex>BB=B</tex>이므로 <tex>Y=AB+\\overline{A}B+B</tex>이다.<br><tex>AB+\\overline{A}B=B(A+\\overline{A})=B</tex>이므로 <tex>Y=B+B=B</tex>가 된다.<br>분배법칙 <tex>(X+A)(X+\\overline{A})=X+A\\overline{A}=X</tex>에서 <tex>X=B</tex>로 두어도 곧바로 <tex>Y=B</tex>임을 알 수 있다."
@@ -24536,7 +24536,7 @@
       },
       {
         "n": 30,
-        "q": "그림과 같은 전력계통의 154[kV] 송전선로에서 고장 지락 임피던스 <tex>Z_{gf}</tex>를 통해서 1선 지락고장이 발생되었을 때 고장점에서 본 영상 %임피던스는? 단, 그림에 표시한 임피던스는 모두 동일용량, 100[MVA] 기준으로 환산한 %임피던스임<br/><img src=\"images/e_0388_b9af65fef8f0.gif\" />",
+        "q": "그림과 같은 전력계통의 154[kV] 송전선로에서 고장 지락 임피던스 <tex>Z_{gf}</tex>를 통해서 1선 지락고장이 발생되었을 때 고장점에서 본 영상 %임피던스는? 단, 그림에 표시한 임피던스는 모두 동일용량, 100[MVA] 기준으로 환산한 %임피던스임<br/><img src=\"images/e_0175_b9af65fef8f0.gif\" />",
         "o": [
           "<tex>Z_0 = Z_l + Z_t + 3Z_{gf}</tex>",
           "<tex>Z_0 = Z_l + Z_t + Z_{gf} + Z_G + Z_{GN}</tex>",
@@ -29036,7 +29036,7 @@
       },
       {
         "n": 2,
-        "q": "그림과 같은 직사각형의 평면 코일이 <tex>B=\\dfrac{0.05}{\\sqrt{2}}(a_x+a_y)\\mathrm{Wb}/m^2</tex> 인 자계에 위치하고 있다. 이 코일에 흐르는 전류가 5A일 때 z축에 있는 코일에서의 토크는 약 몇 N·m 인가?<br/><img src=\"images/e_0568_6b863e75f531.gif\" />",
+        "q": "그림과 같은 직사각형의 평면 코일이 <tex>B=\\dfrac{0.05}{\\sqrt{2}}(a_x+a_y)\\mathrm{Wb}/m^2</tex> 인 자계에 위치하고 있다. 이 코일에 흐르는 전류가 5A일 때 z축에 있는 코일에서의 토크는 약 몇 N·m 인가?<br/><img src=\"images/e_0355_6b863e75f531.gif\" />",
         "o": [
           "2.66×10<sup>-4</sup>a<sub>x</sub>",
           "5.66×10<sup>-4</sup>a<sub>x</sub>",
