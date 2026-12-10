@@ -583,6 +583,7 @@ body.printing-open { overflow: hidden; }
     <div class="in">
       <button class="btn quiet" id="prev" type="button">이전</button>
       <button class="btn quiet" id="gridBtn" type="button" aria-expanded="false" aria-controls="grid">번호</button>
+      <button class="btn quiet" id="calcBtn" type="button" aria-expanded="false" aria-controls="calcPanel" title="공학용 계산기 열기/닫기">🧮 계산기</button>
       <button class="btn" id="next" type="button">다음</button>
     </div>
   </nav>
@@ -625,6 +626,7 @@ body.printing-open { overflow: hidden; }
 <section class="print-sheet" id="printSheet" hidden role="dialog" aria-modal="true" aria-label="PDF 시험지 미리보기"></section>
 
 <script src="./concepts.js"></script>
+<script src="./calc.js"></script>
 <script>
 const CERTS = {"elec_master":{"key":"elec_master","name":"전기기능장","crumb":"전기기능장 필기 · 공개 기출 (2006~2018)","ls":"elec-master","mockQ":60,"mockMin":60,"hasCut":false,"subjIds":[1,2,3],"subj":{"1":{"name":"1구간 (1~20번)","short":"1~20번"},"2":{"name":"2구간 (21~40번)","short":"21~40번"},"3":{"name":"3구간 (41~60번)","short":"41~60번"}},"goal":["전과목 혼합 · 60문항 · 60분 (CBT)","과락 없이 총점 60점(36문항) 이상이면 합격","전기이론 · 전기기기 · 전력전자 · 전기설비설계 및 시공 · 공업경영 통합 출제"],"roundNote":"전기기능장(2006~2018년 25회차) 기출이에요. 구간별 탭에서 20문항씩 나누어 풀 수도 있어요.","mockDesc":"넣은 회차 전체에서 60문항을 무작위로 뽑아요. 과락 없이 총점 60점 이상이면 합격이에요."},"elec_eng":{"key":"elec_eng","name":"전기기사","crumb":"전기기사 필기 · 2027~2029 출제기준 · 공개 기출·복원 (2003~2026)","ls":"elec-eng","mockQ":100,"mockMin":150,"hasCut":true,"subjIds":[1,2,3,4,5],"subj":{"1":{"name":"전기자기학","short":"1과목 자기학"},"2":{"name":"전력공학","short":"2과목 전력공학"},"3":{"name":"전기기기","short":"3과목 전기기기"},"4":{"name":"회로이론 및 제어공학","short":"4과목 회로·제어"},"5":{"name":"전기설비기술기준 (KEC)","short":"5과목 설비기준"}},"goal":["5과목 · 100문항 · 150분, 과목마다 20문항 (CBT · 2027~2029 출제기준 필기 5과목 동일 유지)","과목마다 40점 미만이면 과락, 평균 60점 이상이면 합격","1~20 자기학 · 21~40 전력공학 · 41~60 전기기기 · 61~80 회로이론 및 제어공학 · 81~100 전기설비기술기준(KEC)","5과목은 최신 KEC(한국전기설비규정) 기준이 적용되며, 구 판단기준 출제제외 문항은 실전 모의고사에서 자동 제외돼요"],"roundNote":"2003~2022년 2회(59회차)는 공식 공개 기출, 2022년 3회~2026년 1회(11회차)는 CBT 기출복원 회차예요.","mockDesc":"넣은 회차에서 출제 제외(구 판단기준) 문항을 빼고 과목마다 20문항씩 총 100문항을 무작위로 뽑아요. 끝까지 풀고 제출하면 과목별 점수와 과락 여부를 보여 줘요."},"elec_ind":{"key":"elec_ind","name":"전기산업기사","crumb":"전기산업기사 필기 · 2027~2029 출제기준 · 공개 기출·복원 (2018~2025)","ls":"elec-ind","mockQ":100,"mockMin":150,"hasCut":true,"subjIds":[1,2,3,4,5],"subj":{"1":{"name":"전기자기학","short":"1과목 자기학"},"2":{"name":"전력공학","short":"2과목 전력공학"},"3":{"name":"전기기기","short":"3과목 전기기기"},"4":{"name":"회로이론","short":"4과목 회로이론"},"5":{"name":"전기설비기술기준 (KEC)","short":"5과목 설비기준"}},"goal":["5과목 · 100문항 · 150분, 과목마다 20문항 (CBT · 2027~2029 출제기준 필기 5과목 동일 유지)","과목마다 40점 미만이면 과락, 평균 60점 이상이면 합격","1~20 자기학 · 21~40 전력공학 · 41~60 전기기기 · 61~80 회로이론(과도현상·라플라스·4단자망 포함) · 81~100 전기설비기술기준(KEC)","5과목은 최신 KEC(한국전기설비규정) 기준이 적용되며, 구 판단기준 출제제외 문항은 실전 모의고사에서 자동 제외돼요"],"roundNote":"2018~2020년 2회는 공식 공개 기출, 2020년 3회~2025년 3회는 CBT 기출복원 회차예요.","mockDesc":"넣은 회차에서 출제 제외(구 판단기준) 문항을 빼고 과목마다 20문항씩 총 100문항을 무작위로 뽑아요. 끝까지 풀고 제출하면 과목별 점수와 과락 여부를 보여 줘요."},"elec_tech":{"key":"elec_tech","name":"전기기능사","crumb":"전기기능사 필기 · 공개 기출·복원 (2014~2025)","ls":"elec-tech","mockQ":60,"mockMin":60,"hasCut":false,"subjIds":[1,2,3],"subj":{"1":{"name":"1구간 (1~20번)","short":"1~20번"},"2":{"name":"2구간 (21~40번)","short":"21~40번"},"3":{"name":"3구간 (41~60번)","short":"41~60번"}},"goal":["전과목 혼합 · 60문항 · 60분 (CBT)","과락 없이 총점 60점(36문항) 이상이면 합격","전기이론 · 전기기기 · 전기설비 통합 출제 (2014~2016년 공개 기출 + 2017~2025년 복원)"],"roundNote":"전기기능사는 전과목 혼합 60문항으로 출제돼요. 구간별 탭에서 20문항씩 나누어 풀 수도 있어요.","mockDesc":"넣은 회차 전체에서 60문항을 무작위로 뽑아요. 과락 없이 총점 60점 이상이면 합격이에요."}};
 const IMGS = {};
@@ -998,7 +1000,7 @@ function leave(tab) {
   showHome();
 }
 function showHome() {
-  els("play").hidden = true; els("result").hidden = true; els("home").hidden = false;
+  els("play").hidden = true; if (window.CBTCalc) window.CBTCalc.close(); els("result").hidden = true; els("home").hidden = false;
   setTab(TAB);
   renderHome(); window.scrollTo(0, 0);
 }
@@ -1075,7 +1077,7 @@ function finishMock() {
   if (wrong.length) els("againWrong").onclick = () => startSession("practice", "오답 노트", "모의고사 틀린 문제", wrong);
 }
 function showResult(h) {
-  els("play").hidden = true; els("home").hidden = true;
+  els("play").hidden = true; if (window.CBTCalc) window.CBTCalc.close(); els("home").hidden = true;
   const r = els("result"); r.hidden = false; r.innerHTML = h;
   setNav();
   els("toHome").onclick = showHome;
@@ -1301,6 +1303,7 @@ els("resumeGo").onclick = () => {
 };
 els("resumeDrop").onclick = () => { lsDel(LS.s); renderHome(); };
 document.addEventListener("keydown", e => {
+  if ((els("aiModal") && !els("aiModal").hidden) || (els("calcPanel") && !els("calcPanel").hidden) || (document.activeElement && /^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName))) return;
   if (!els("aiModal").hidden) { if (e.key === "Escape") closeAIModal(); return; }
   if (els("play").hidden || e.metaKey || e.ctrlKey || e.altKey) return;
   if (e.key >= "1" && e.key <= "4") choose(+e.key);
